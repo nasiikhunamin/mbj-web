@@ -6,6 +6,7 @@ from pathlib import Path
 
 from rag_service.config import (
     available_configs,
+    expected_ablation_matrix,
     expected_experiment_matrix,
     load_config,
     validate_configs,
@@ -27,10 +28,26 @@ class TestExperimentMatrix(unittest.TestCase):
         self.assertEqual(matrix["E13"], ("structure_aware", "dense"))
         self.assertEqual(matrix["E16"], ("structure_aware", "hybrid_rerank"))
 
+    def test_ablation_matrix_contains_eight_rows(self):
+        matrix = expected_ablation_matrix()
+
+        self.assertEqual(len(matrix), 8)
+        self.assertEqual(list(matrix), [f"E{number:02d}" for number in range(17, 25)])
+        self.assertEqual(matrix["E17"], ("fixed", "dense_rerank"))
+        self.assertEqual(matrix["E18"], ("fixed", "sparse_rerank"))
+        self.assertEqual(matrix["E19"], ("recursive", "dense_rerank"))
+        self.assertEqual(matrix["E20"], ("recursive", "sparse_rerank"))
+        self.assertEqual(matrix["E21"], ("semantic", "dense_rerank"))
+        self.assertEqual(matrix["E22"], ("semantic", "sparse_rerank"))
+        self.assertEqual(matrix["E23"], ("structure_aware", "dense_rerank"))
+        self.assertEqual(matrix["E24"], ("structure_aware", "sparse_rerank"))
+
 
 class TestConfigFiles(unittest.TestCase):
-    def test_all_sixteen_files_exist_and_are_valid(self):
-        self.assertEqual(available_configs(), [f"E{number:02d}" for number in range(1, 17)])
+    def test_all_base_and_ablation_files_exist_and_are_valid(self):
+        self.assertEqual(
+            available_configs(), [f"E{number:02d}" for number in range(1, 25)]
+        )
         self.assertEqual(validate_configs(), [])
 
     def test_every_file_matches_the_matrix(self):
@@ -50,6 +67,21 @@ class TestConfigFiles(unittest.TestCase):
                     config.reranker_enabled,
                     retrieval == "hybrid_rerank",
                 )
+
+    def test_ablation_files_match_the_matrix(self):
+        for code, (chunking, retrieval) in expected_ablation_matrix().items():
+            with self.subTest(code=code):
+                config = load_config(code)
+                self.assertEqual(config.code, code)
+                self.assertEqual(config.chunking_strategy, chunking)
+                self.assertEqual(config.retrieval_method, retrieval)
+                self.assertTrue(config.reranker_enabled)
+                self.assertEqual(config.initial_candidates, 20)
+                self.assertEqual(config.final_top_n, 5)
+                self.assertEqual(config.reranker_model, "BAAI/bge-reranker-v2-m3")
+                self.assertEqual(config.reranker_top_n, 5)
+                self.assertEqual(config.dense_collection, f"chroma_{chunking}")
+                self.assertEqual(config.bm25_index, f"bm25_{chunking}")
 
     def test_e16_matches_the_prd_appendix_b(self):
         config = load_config("E16")

@@ -26,7 +26,7 @@ import time
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Sequence, Union
+from typing import Any, Dict, List, Optional, Sequence, Tuple, Union
 
 from rag_service.retrievers.base import RetrievedChunk
 
@@ -49,6 +49,57 @@ logger = logging.getLogger(__name__)
 DEFAULT_MODEL_NAME = "rag-su/deepseek-v4.1-flash:free"
 DEFAULT_BASE_URL = "http://localhost:20128/v1"
 DEFAULT_API_KEY_ENV = "TOKENHARBOR_API_KEY"
+
+#: Routes that serve the *same* underlying model. When one route is rate-limited
+#: or out of credit, the client tries the next one. Override with the
+#: comma-separated ``GENERATOR_MODEL_FALLBACKS`` environment variable.
+DEFAULT_FALLBACK_MODELS: Tuple[str, ...] = (
+    "tok-skr/deepseek-v4.1-flash:free",
+    "ban-so/deepseek-v4.1-flash",
+    "harbor-dev/deepseek-v4.1-flash:free",
+)
+
+#: HTTP statuses that mean "this route is unavailable", not "bad request".
+_ROUTE_FAILURE_STATUS = frozenset({401, 402, 403, 404, 408, 409, 429})
+
+
+def _parse_model_list(raw: Any) -> Tuple[str, ...]:
+    """Normalize a comma-separated string or sequence into a clean tuple."""
+    if raw is None:
+        return ()
+    if isinstance(raw, str):
+        items = raw.split(",")
+    else:
+        items = list(raw)
+    cleaned: List[str] = []
+    for item in items:
+        name = str(item or "").strip()
+        if name and name not in cleaned:
+            cleaned.append(name)
+    return tuple(cleaned)
+
+
+def is_route_failure(exc: BaseException) -> bool:
+    """Return True when the failure is route-specific and retrying helps."""
+    status = getattr(exc, "status_code", None)
+    if isinstance(status, int):
+        return status in _ROUTE_FAILURE_STATUS or status >= 500
+    text = str(exc).lower()
+    markers = (
+        "payment required",
+        "too many requests",
+        "rate limit",
+        "quota",
+        "unauthorized",
+        "not found",
+        "connection error",
+        "timed out",
+        "timeout",
+        "service unavailable",
+        "bad gateway",
+        "temporarily",
+    )
+    return any(marker in text for marker in markers)
 
 #: Canonical refusal sentence required by PRD section 6.5.
 REFUSAL_MESSAGE = (
@@ -122,10 +173,16 @@ class GenerationConfig:
     disable_thinking: bool = True
     timeout_seconds: float = 30.0
     max_retries: int = 2
+    fallback_model_names: Tuple[str, ...] = DEFAULT_FALLBACK_MODELS
 
     def __post_init__(self) -> None:
         if not self.model_name or not self.model_name.strip():
             raise ValueError("model_name must not be empty")
+        for name in self.fallback_model_names:
+            if not isinstance(name, str) or not name.strip():
+                raise ValueError(
+                    "fallback_model_names must contain non-empty model ids"
+                )
         if not self.base_url.startswith(("http://", "https://")):
             raise ValueError(f"base_url must be an HTTP(S) URL, got {self.base_url!r}")
         if not 0.0 <= self.temperature <= 2.0:
@@ -159,6 +216,9 @@ class GenerationConfig:
         raw_seed = os.getenv("GENERATOR_SEED")
         if raw_seed:
             values["seed"] = int(raw_seed)
+        raw_fallbacks = os.getenv("GENERATOR_MODEL_FALLBACKS")
+        if raw_fallbacks is not None:
+            values["fallback_model_names"] = _parse_model_list(raw_fallbacks)
         values.update(overrides)
         return cls(**values)
 
@@ -210,6 +270,7 @@ class GeneratorClient:
         self.config = config or GenerationConfig.from_env()
         self._client = client
         self._explicit_api_key = api_key
+        self._route_used: Optional[str] = None
 
         if client is None:
             self._client = self._build_client()
@@ -258,7 +319,10 @@ class GeneratorClient:
         return {
             "provider": "Token Harbor (OpenAI-compatible gateway)",
             "base_url": self.config.base_url,
-            "requested_model": self.config.model_name,
+            "requested_model": self._route_used or self.config.model_name,
+            "primary_model": self.config.model_name,
+            "fallback_models": list(self.config.fallback_model_names),
+            "route_used": self._route_used or self.config.model_name,
             "model_snapshot": "rolling free route (no dated snapshot)",
             "temperature": self.config.temperature,
             "seed": self.config.seed,
@@ -266,7 +330,17 @@ class GeneratorClient:
             "max_output_tokens": self.config.max_output_tokens,
         }
 
-    def _request_kwargs(self, question: str, context: str) -> Dict[str, Any]:
+    def _route_candidates(self) -> List[str]:
+        """Primary route first, then every configured same-model fallback."""
+        routes = [self.config.model_name]
+        for name in self.config.fallback_model_names:
+            if name not in routes:
+                routes.append(name)
+        return routes
+
+    def _request_kwargs(
+        self, question: str, context: str, model_name: Optional[str] = None
+    ) -> Dict[str, Any]:
         user_content = (
             "KONTEKS DOKUMEN RESMI:\n"
             f"{context}\n\n"
@@ -275,7 +349,7 @@ class GeneratorClient:
             "Jawab hanya berdasarkan konteks di atas."
         )
         kwargs: Dict[str, Any] = {
-            "model": self.config.model_name,
+            "model": model_name or self.config.model_name,
             "messages": [
                 {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": user_content},
@@ -291,8 +365,10 @@ class GeneratorClient:
             kwargs["extra_body"] = {"thinking": {"type": "disabled"}}
         return kwargs
 
-    def _create_completion(self, question: str, context: str) -> Any:
-        kwargs = self._request_kwargs(question, context)
+    def _create_completion_for(
+        self, model_name: str, question: str, context: str
+    ) -> Any:
+        kwargs = self._request_kwargs(question, context, model_name=model_name)
         try:
             return self._client.chat.completions.create(**kwargs)
         except Exception as exc:
@@ -314,6 +390,29 @@ class GeneratorClient:
                         f"generator request failed: {retry_exc}"
                     ) from retry_exc
             raise GeneratorError(f"generator request failed: {exc}") from exc
+
+    def _create_completion(self, question: str, context: str) -> Any:
+        """Call the primary route, falling back on route-specific failures."""
+        routes = self._route_candidates()
+        last_error: Optional[GeneratorError] = None
+        for position, route in enumerate(routes):
+            try:
+                response = self._create_completion_for(route, question, context)
+                self._route_used = route
+                return response
+            except GeneratorError as exc:
+                cause = exc.__cause__ or exc
+                if is_route_failure(cause) and position < len(routes) - 1:
+                    logger.warning(
+                        "Generator route %r unavailable (%s); trying %r.",
+                        route,
+                        cause,
+                        routes[position + 1],
+                    )
+                    last_error = exc
+                    continue
+                raise
+        raise last_error or GeneratorError("no generator route is available")
 
     @staticmethod
     def _looks_like_unsupported_param(exc: Exception) -> bool:
@@ -349,14 +448,15 @@ class GeneratorClient:
         prompt_tokens = int(getattr(usage, "prompt_tokens", 0) or 0)
         completion_tokens = int(getattr(usage, "completion_tokens", 0) or 0)
         returned_model = str(getattr(response, "model", "") or self.config.model_name)
+        route_used = self._route_used or self.config.model_name
         fingerprint = getattr(response, "system_fingerprint", None)
         created_at = int(getattr(response, "created", 0) or 0)
 
-        if returned_model != self.config.model_name:
+        if returned_model != route_used:
             logger.warning(
                 "Gateway served model %r, expected %r",
                 returned_model,
-                self.config.model_name,
+                route_used,
             )
 
         is_refusal = _normalize_whitespace(REFUSAL_MESSAGE) in _normalize_whitespace(
@@ -366,6 +466,7 @@ class GeneratorClient:
 
         snapshot = {
             **self.snapshot_metadata(),
+            "route_used": route_used,
             "returned_model": returned_model,
             "system_fingerprint": fingerprint,
             "execution_date": datetime.now(timezone.utc).isoformat(),
@@ -376,7 +477,7 @@ class GeneratorClient:
             answer=answer,
             sources=sources,
             is_refusal=is_refusal,
-            requested_model=self.config.model_name,
+            requested_model=route_used,
             returned_model=returned_model,
             provider="tokenharbor",
             system_fingerprint=fingerprint,
@@ -395,8 +496,8 @@ class GeneratorClient:
             answer=REFUSAL_MESSAGE,
             sources=[],
             is_refusal=True,
-            requested_model=self.config.model_name,
-            returned_model=self.config.model_name,
+            requested_model=self._route_used or self.config.model_name,
+            returned_model=self._route_used or self.config.model_name,
             provider="tokenharbor",
             system_fingerprint=None,
             created_at=0,

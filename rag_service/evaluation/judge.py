@@ -39,6 +39,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
+from rag_service.llm.generator import _parse_model_list, is_route_failure
+
 try:
     from openai import OpenAI
 
@@ -57,6 +59,11 @@ logger = logging.getLogger(__name__)
 DEFAULT_JUDGE_MODEL = "mimo-v2.6-flash:free"
 DEFAULT_JUDGE_BASE_URL = "https://tokenharbor.ai/v1"
 DEFAULT_JUDGE_API_KEY_ENV = "TOKENHARBOR_API_KEY"
+
+#: Optional same-family judge routes. Empty by default: a fallback must belong to
+#: the same family as the primary judge, so enable it explicitly with the
+#: comma-separated ``JUDGE_MODEL_FALLBACKS`` environment variable.
+DEFAULT_FALLBACK_JUDGE_MODELS: Tuple[str, ...] = ()
 
 #: The generator family, used by :func:`assert_independent_judge` (ADR 0001).
 GENERATOR_FAMILY = "deepseek"
@@ -123,6 +130,9 @@ def model_family(model_name: str) -> str:
     name = (model_name or "").strip().lower()
     if not name:
         return "unknown"
+    # Gateway route prefixes (``rag-su/``, ``tok-skr/``, ``ru-crat/deepseek-ai/``)
+    # are not part of the model family; compare only the model segment.
+    name = name.rsplit("/", 1)[-1]
     name = name.split(":", 1)[0]
     for prefix, family in _FAMILY_PREFIXES:
         if name.startswith(prefix):
@@ -244,10 +254,16 @@ class JudgeConfig:
     json_max_attempts: int = 3
     allow_same_family: bool = False
     generator_model: str = DEFAULT_GENERATOR_MODEL
+    fallback_model_names: Tuple[str, ...] = DEFAULT_FALLBACK_JUDGE_MODELS
 
     def __post_init__(self) -> None:
         if not self.model_name or not self.model_name.strip():
             raise ValueError("model_name must not be empty")
+        for name in self.fallback_model_names:
+            if not isinstance(name, str) or not name.strip():
+                raise ValueError(
+                    "fallback_model_names must contain non-empty model ids"
+                )
         if not self.base_url.startswith(("http://", "https://")):
             raise ValueError(f"base_url must be an HTTP(S) URL, got {self.base_url!r}")
         if not self.api_key_env or not self.api_key_env.strip():
@@ -287,7 +303,12 @@ class JudgeConfig:
             "api_key_env": os.getenv("JUDGE_API_KEY_ENV", DEFAULT_JUDGE_API_KEY_ENV),
             "temperature": float(os.getenv("JUDGE_TEMPERATURE", "0.0")),
             "max_output_tokens": int(os.getenv("JUDGE_MAX_OUTPUT_TOKENS", "3000")),
+            "generator_model": os.getenv("GENERATOR_MODEL", DEFAULT_GENERATOR_MODEL),
         }
+
+        raw_fallbacks = os.getenv("JUDGE_MODEL_FALLBACKS")
+        if raw_fallbacks:
+            values["fallback_model_names"] = _parse_model_list(raw_fallbacks)
 
         raw_attempts = os.getenv("JUDGE_JSON_MAX_ATTEMPTS")
         if raw_attempts:
@@ -319,6 +340,7 @@ class JudgeConfig:
             "json_max_attempts",
             "allow_same_family",
             "generator_model",
+            "fallback_model_names",
         }
         unknown = sorted(set(values) - allowed)
         if unknown:
@@ -391,6 +413,14 @@ class JudgeClient:
             self.config.generator_model,
             allow_same_family=self.config.allow_same_family,
         )
+        for name in self.config.fallback_model_names:
+            fallback_family = model_family(name)
+            if fallback_family != self.family:
+                raise JudgeError(
+                    f"judge fallback {name!r} is family {fallback_family!r}, "
+                    f"expected {self.family!r} (same as the primary judge)"
+                )
+        self._route_used: Optional[str] = None
         self._client = client
         self._explicit_api_key = api_key
 
@@ -420,7 +450,10 @@ class JudgeClient:
         """Describe the judge identity and endpoint before any call is made."""
         return {
             "base_url": self.config.base_url,
-            "requested_model": self.config.model_name,
+            "requested_model": self._route_used or self.config.model_name,
+            "primary_model": self.config.model_name,
+            "fallback_models": list(self.config.fallback_model_names),
+            "route_used": self._route_used or self.config.model_name,
             "judge_family": self.family,
             "generator_model": self.config.generator_model,
             "independent_family": self.family != model_family(self.config.generator_model),
@@ -429,7 +462,16 @@ class JudgeClient:
             "max_output_tokens": self.config.max_output_tokens,
         }
 
-    def _create_completion(self, prompt: str, system: Optional[str]) -> Any:
+    def _route_candidates(self) -> List[str]:
+        routes = [self.config.model_name]
+        for name in self.config.fallback_model_names:
+            if name not in routes:
+                routes.append(name)
+        return routes
+
+    def _create_completion_for(
+        self, model_name: str, prompt: str, system: Optional[str]
+    ) -> Any:
         messages: List[Dict[str, str]] = []
         if system:
             messages.append({"role": "system", "content": system})
@@ -437,13 +479,36 @@ class JudgeClient:
 
         try:
             return self._client.chat.completions.create(
-                model=self.config.model_name,
+                model=model_name,
                 messages=messages,
                 temperature=self.config.temperature,
                 max_tokens=self.config.max_output_tokens,
             )
         except Exception as exc:  # noqa: BLE001 - boundary to the provider SDK
             raise JudgeError(f"judge request failed: {exc}") from exc
+
+    def _create_completion(self, prompt: str, system: Optional[str]) -> Any:
+        """Call the primary judge route, falling back on route failures."""
+        routes = self._route_candidates()
+        last_error: Optional[JudgeError] = None
+        for position, route in enumerate(routes):
+            try:
+                response = self._create_completion_for(route, prompt, system)
+                self._route_used = route
+                return response
+            except JudgeError as exc:
+                cause = exc.__cause__ or exc
+                if is_route_failure(cause) and position < len(routes) - 1:
+                    logger.warning(
+                        "Judge route %r unavailable (%s); trying %r.",
+                        route,
+                        cause,
+                        routes[position + 1],
+                    )
+                    last_error = exc
+                    continue
+                raise
+        raise last_error or JudgeError("no judge route is available")
 
     @staticmethod
     def _read_response(response: Any, model_name: str, latency_ms: float, attempts: int) -> Tuple[str, Dict[str, Any]]:
@@ -478,7 +543,12 @@ class JudgeClient:
         started = time.perf_counter()
         response = self._create_completion(prompt.strip(), system)
         latency_ms = (time.perf_counter() - started) * 1000.0
-        text, metadata = self._read_response(response, self.config.model_name, latency_ms, 1)
+        text, metadata = self._read_response(
+            response,
+            self._route_used or self.config.model_name,
+            latency_ms,
+            1,
+        )
 
         if not text:
             raise JudgeError("judge returned an empty completion")
@@ -506,7 +576,10 @@ class JudgeClient:
             response = self._create_completion(prompt.strip(), system)
             latency_ms = (time.perf_counter() - started) * 1000.0
             text, metadata = self._read_response(
-                response, self.config.model_name, latency_ms, attempt
+                response,
+                self._route_used or self.config.model_name,
+                latency_ms,
+                attempt,
             )
 
             try:

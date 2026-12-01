@@ -1,0 +1,230 @@
+{
+ "E23|gt-001|15c831c049709e7d": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-002|2029e1abc00b90cd": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-003|6fc789d8146ce497": {
+  "faithfulness": 0.8571428571428571,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-004|f29c8fc3c09c3a4e": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-005|f169b38b5a78aba8": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-006|7098032be1db3ab9": {
+  "faithfulness": 0.8333333333333334,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-007|6061cceec0378938": {
+  "faithfulness": 0.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-008|2bf305ab65ab7115": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-009|363950b37e6f0c79": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-010|5586afd5b0835159": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-011|bf102a8c00748923": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-012|ccde8b474f7361b8": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-013|1b9c6bb7d2e08660": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-014|c400402d3a9f9db3": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-016|0e9cd6029e9c4b7f": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-017|e38ee0327bd4156c": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-018|eea5541b4ebfdb81": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-019|f95d811ba43ab0c3": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-020|cb8f043cd75afdbd": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-021|7049c5a011c3b239": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-022|80127d79970ea4f9": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-023|5f90da4b52f577ac": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-024|f312643652a797f1": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-025|b956ef6b3d3b32be": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-026|2c2306b450eb7ddd": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-027|5e7043ab3b0ebe5a": {
+  "faithfulness": 0.75,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-028|0e4897249745016c": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-029|fd58a4afe9a0174d": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-030|a1449e61d7f014ab": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-031|b6f6370dd721875a": {
+  "faithfulness": 0.3333333333333333,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-032|31f6884df657afab": {
+  "faithfulness": 0.5,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-033|79b84a7cd97527d6": {
+  "faithfulness": 0.75,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-034|c3e74a8d3242928f": {
+  "faithfulness": 0.875,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-035|02f7e8bf39f60a67": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-036|e19e4af5dbf7867a": {
+  "faithfulness": 0.9090909090909091,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-037|344cd1cc01c0e5cf": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-038|d5a2aa12cbbbd1ae": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-039|3f11d33db7ae68c3": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-040|82567e8b3bafb0c2": {
+  "faithfulness": 0.6666666666666666,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-041|ddfee6037965c7a5": {
+  "faithfulness": 0.5,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-042|5caf8b9e93934949": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-043|8aeb8626df54de61": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-044|e2fff3390bc306e5": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-045|947097ee1e7ed71d": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-046|7e7ee9c73fa33607": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-047|0d0ef4af424b89ef": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-048|34d134204c4bee3e": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-049|f7dc01179316dc88": {
+  "faithfulness": 0.75,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-050|e4f387a40ba1905b": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-051|472e4890d9b08b53": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-052|36f6257509ff6437": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-053|82bc2672b9cecc6a": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-054|0fcd4f93f61bcc32": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-055|f005be34dc360615": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-056|cd5d873a84fa316e": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-057|270bd64d457bfedd": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ },
+ "E23|gt-058|8e2373813f143767": {
+  "faithfulness": 1.0,
+  "judge_model": "rag-su/mimo-v2.6-flash:free"
+ }
+}

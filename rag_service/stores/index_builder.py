@@ -6,7 +6,7 @@ same four index pairs and never create extra collections.
 
 import json
 from pathlib import Path
-from typing import Any, Dict, Iterable, List, Optional, Sequence, Union
+from typing import Any, Callable, Dict, Iterable, List, Optional, Sequence, Union
 
 from rag_service.chunkers import (
     FixedSizeChunker,
@@ -21,14 +21,29 @@ from rag_service.stores.chroma_manager import ChromaManager
 STRATEGIES = ("fixed", "recursive", "semantic", "structure_aware")
 
 
-def create_chunker(strategy: str, chunk_size: int = 512, chunk_overlap: int = 50):
-    """Instantiate the chunker for a strategy code."""
+def create_chunker(
+    strategy: str,
+    chunk_size: int = 512,
+    chunk_overlap: int = 50,
+    embedding_fn: Optional[Callable[[List[str]], List[List[float]]]] = None,
+):
+    """Instantiate the chunker for a strategy code.
+
+    ``embedding_fn`` is only meaningful for the semantic chunker. When it is
+    provided (the index builder passes ``E5Encoder.embed_documents``), sentence
+    boundaries follow the real E5 embedding space instead of the bag-of-words
+    test fallback.
+    """
     if strategy == "fixed":
         return FixedSizeChunker(chunk_size=chunk_size, chunk_overlap=chunk_overlap)
     if strategy == "recursive":
         return RecursiveCharacterChunker(chunk_size=chunk_size, chunk_overlap=chunk_overlap)
     if strategy == "semantic":
-        return SemanticChunker(chunk_size=chunk_size, chunk_overlap=chunk_overlap)
+        return SemanticChunker(
+            chunk_size=chunk_size,
+            chunk_overlap=chunk_overlap,
+            embedding_fn=embedding_fn,
+        )
     if strategy == "structure_aware":
         return StructureAwareChunker(chunk_size=chunk_size, chunk_overlap=chunk_overlap)
     raise ValueError(f"unknown strategy {strategy!r}; expected one of {STRATEGIES}")
@@ -104,7 +119,12 @@ def build_indexes(
     }
 
     for strategy in strategies:
-        chunker = create_chunker(strategy)
+        chunker = create_chunker(
+            strategy,
+            embedding_fn=(
+                encoder.embed_documents if strategy == "semantic" else None
+            ),
+        )
         chunks = []
         for document in documents:
             chunks.extend(chunker.chunk_document(document))

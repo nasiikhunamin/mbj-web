@@ -1,4 +1,12 @@
-"""Semantic chunker with similarity breakpoints and strict 512-token recursive fallback."""
+"""Semantic chunker with similarity breakpoints and strict 512-token recursive fallback.
+
+Sentence boundaries are detected in an embedding space. Production indexing
+(``rag_service.stores.index_builder``) injects ``E5Encoder.embed_documents`` so
+the semantic strategy uses ``intfloat/multilingual-e5-base`` exactly like the
+other three strategies. The built-in bag-of-words embedder is kept only as an
+explicit deterministic fallback for unit tests / fully offline runs; it must not
+be used for reported experimental results (run ``scripts/check_embeddings.py``).
+"""
 
 import math
 import re
@@ -21,7 +29,8 @@ def _cosine_similarity(vec_a: List[float], vec_b: List[float]) -> float:
 def _default_bag_of_words_embed(texts: List[str]) -> List[List[float]]:
     """Lightweight deterministic character n-gram / word embedding fallback.
 
-    Used when external dense embedding models are offline or during unit tests.
+    Used only when no ``embedding_fn`` is injected (unit tests / fully offline
+    runs). Reported experiments must inject the real E5 encoder instead.
     """
     vocab: Dict[str, int] = {}
     doc_tokens: List[List[str]] = []

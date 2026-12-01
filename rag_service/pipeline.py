@@ -104,19 +104,21 @@ class RAGPipeline:
             raise ValueError("generator is required")
 
         method = config.retrieval_method
-        if method == "dense" and dense is None:
-            raise ValueError("dense retriever is required for retrieval_method=dense")
-        if method == "sparse_bm25" and sparse is None:
+        if method in ("dense", "dense_rerank") and dense is None:
             raise ValueError(
-                "sparse retriever is required for retrieval_method=sparse_bm25"
+                f"dense retriever is required for retrieval_method={method}"
+            )
+        if method in ("sparse_bm25", "sparse_rerank") and sparse is None:
+            raise ValueError(
+                f"sparse retriever is required for retrieval_method={method}"
             )
         if method in ("hybrid_rrf", "hybrid_rerank") and hybrid is None:
             raise ValueError(
                 f"hybrid retriever is required for retrieval_method={method}"
             )
-        if method == "hybrid_rerank" and reranker is None:
+        if method in ("hybrid_rerank", "dense_rerank", "sparse_rerank") and reranker is None:
             raise ValueError(
-                "reranker is required for retrieval_method=hybrid_rerank"
+                f"reranker is required for retrieval_method={method}"
             )
 
         if tokenizer is None:
@@ -160,6 +162,28 @@ class RAGPipeline:
                 question,
                 top_k=self.config.initial_candidates,
                 candidate_k=self.config.initial_candidates,
+            )
+            rerank_started = time.perf_counter()
+            chunks = self.reranker.rerank(
+                question,
+                candidates,
+                top_n=self.config.reranker_top_n,
+            )
+            rerank_latency_ms = (time.perf_counter() - rerank_started) * 1000.0
+        elif method == "dense_rerank":
+            candidates = self.dense.retrieve(
+                question, top_k=self.config.initial_candidates
+            )
+            rerank_started = time.perf_counter()
+            chunks = self.reranker.rerank(
+                question,
+                candidates,
+                top_n=self.config.reranker_top_n,
+            )
+            rerank_latency_ms = (time.perf_counter() - rerank_started) * 1000.0
+        elif method == "sparse_rerank":
+            candidates = self.sparse.retrieve(
+                question, top_k=self.config.initial_candidates
             )
             rerank_started = time.perf_counter()
             chunks = self.reranker.rerank(

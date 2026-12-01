@@ -179,9 +179,9 @@ class TestLockedGenerationParameters(unittest.TestCase):
     def test_defaults_match_the_locked_model(self):
         config = GenerationConfig()
         self.assertEqual(config.model_name, DEFAULT_MODEL_NAME)
-        self.assertEqual(config.model_name, "deepseek-v4.1-flash:free")
+        self.assertEqual(config.model_name, "rag-su/deepseek-v4.1-flash:free")
         self.assertEqual(config.base_url, DEFAULT_BASE_URL)
-        self.assertEqual(config.base_url, "https://tokenharbor.ai/v1")
+        self.assertEqual(config.base_url, "http://localhost:20128/v1")
         self.assertEqual(config.temperature, 0.0)
         self.assertEqual(config.max_output_tokens, 600)
 
@@ -190,7 +190,8 @@ class TestLockedGenerationParameters(unittest.TestCase):
         client.generate("Apa syarat usia?", [make_chunk()])
 
         request = fake.completions.calls[0]
-        self.assertEqual(request["model"], "deepseek-v4.1-flash:free")
+        self.assertEqual(request["model"], DEFAULT_MODEL_NAME)
+        self.assertEqual(request["model"], "rag-su/deepseek-v4.1-flash:free")
         self.assertEqual(request["temperature"], 0.0)
         self.assertEqual(request["max_tokens"], 600)
         self.assertEqual(request["extra_body"], {"thinking": {"type": "disabled"}})
@@ -223,7 +224,8 @@ class TestSnapshotTracking(unittest.TestCase):
         client, _ = build_client(response)
         result = client.generate("Apa syarat usia?", [make_chunk()])
 
-        self.assertEqual(result.requested_model, "deepseek-v4.1-flash:free")
+        self.assertEqual(result.requested_model, DEFAULT_MODEL_NAME)
+        self.assertEqual(result.requested_model, "rag-su/deepseek-v4.1-flash:free")
         self.assertEqual(result.returned_model, "deepseek-v4.1-flash-free-2026-10")
         self.assertEqual(result.system_fingerprint, "fp_live_42")
         self.assertEqual(result.prompt_tokens, 320)
@@ -236,8 +238,10 @@ class TestSnapshotTracking(unittest.TestCase):
         snapshot = client.snapshot_metadata()
 
         self.assertEqual(snapshot["provider"], "Token Harbor (OpenAI-compatible gateway)")
-        self.assertEqual(snapshot["base_url"], "https://tokenharbor.ai/v1")
-        self.assertEqual(snapshot["requested_model"], "deepseek-v4.1-flash:free")
+        self.assertEqual(snapshot["base_url"], DEFAULT_BASE_URL)
+        self.assertEqual(snapshot["base_url"], "http://localhost:20128/v1")
+        self.assertEqual(snapshot["requested_model"], DEFAULT_MODEL_NAME)
+        self.assertEqual(snapshot["requested_model"], "rag-su/deepseek-v4.1-flash:free")
         self.assertIn("no dated snapshot", snapshot["model_snapshot"])
 
 
@@ -293,6 +297,90 @@ class TestConfigFromEnv(unittest.TestCase):
             config = GenerationConfig.from_env(model_name="explicit")
 
         self.assertEqual(config.model_name, "explicit")
+
+    def test_fallback_models_are_parsed_from_env(self):
+        with patch.dict(
+            os.environ,
+            {"GENERATOR_MODEL_FALLBACKS": "tok-skr/deepseek-v4.1-flash:free, ban-so/deepseek-v4.1-flash"},
+        ):
+            config = GenerationConfig.from_env()
+
+        self.assertEqual(
+            config.fallback_model_names,
+            ("tok-skr/deepseek-v4.1-flash:free", "ban-so/deepseek-v4.1-flash"),
+        )
+
+
+class _ModelAwareCompletions:
+    """Fail for selected model ids, succeed for the rest."""
+
+    def __init__(self, failing, response):
+        self.failing = set(failing)
+        self.response = response
+        self.calls = []
+
+    def create(self, **kwargs):
+        self.calls.append(kwargs)
+        if kwargs["model"] in self.failing:
+            raise RuntimeError("Error code: 429 - Too Many Requests")
+        return self.response
+
+
+class _AlwaysFailingCompletions:
+    def __init__(self, message):
+        self.message = message
+        self.calls = []
+
+    def create(self, **kwargs):
+        self.calls.append(kwargs)
+        raise RuntimeError(self.message)
+
+
+class TestRouteFallback(unittest.TestCase):
+    """A rate-limited route must fall back to the same model on another route."""
+
+    def test_rate_limited_primary_falls_back(self):
+        completions = _ModelAwareCompletions(
+            failing={DEFAULT_MODEL_NAME}, response=make_response(IN_SCOPE_ANSWER)
+        )
+        client = GeneratorClient(
+            config=GenerationConfig(
+                model_name=DEFAULT_MODEL_NAME,
+                fallback_model_names=("tok-skr/deepseek-v4.1-flash:free",),
+            ),
+            client=SimpleNamespace(
+                chat=SimpleNamespace(completions=completions)
+            ),
+        )
+
+        result = client.generate("Apa syarat usia?", [make_chunk()])
+
+        self.assertEqual(
+            [call["model"] for call in completions.calls],
+            [DEFAULT_MODEL_NAME, "tok-skr/deepseek-v4.1-flash:free"],
+        )
+        self.assertEqual(
+            result.requested_model, "tok-skr/deepseek-v4.1-flash:free"
+        )
+        self.assertEqual(
+            result.snapshot["route_used"], "tok-skr/deepseek-v4.1-flash:free"
+        )
+
+    def test_bad_request_does_not_fall_back(self):
+        completions = _AlwaysFailingCompletions(
+            "Error code: 400 - invalid request"
+        )
+        client = GeneratorClient(
+            config=GenerationConfig(
+                model_name=DEFAULT_MODEL_NAME,
+                fallback_model_names=("tok-skr/deepseek-v4.1-flash:free",),
+            ),
+            client=SimpleNamespace(chat=SimpleNamespace(completions=completions)),
+        )
+
+        with self.assertRaises(GeneratorError):
+            client.generate("Apa syarat usia?", [make_chunk()])
+        self.assertEqual(len(completions.calls), 1)
 
 
 if __name__ == "__main__":

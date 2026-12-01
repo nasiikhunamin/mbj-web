@@ -21,7 +21,9 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+from rag_service.config import BASE_RETRIEVAL_METHODS  # noqa: E402
 from rag_service.statistics.plots import PlotError, generate_all  # noqa: E402
+
 
 
 def parse_args() -> argparse.Namespace:
@@ -40,6 +42,11 @@ def parse_args() -> argparse.Namespace:
         "--metric",
         default="faithfulness_mean",
         help="Metric for the heatmap and interaction plot (default: faithfulness_mean).",
+    )
+    parser.add_argument(
+        "--include-ablation",
+        action="store_true",
+        help="Also plot the Tier-2 rerank-ablation methods (dense_rerank/sparse_rerank).",
     )
     return parser.parse_args()
 
@@ -62,6 +69,10 @@ def main() -> int:
         return 1
 
     summary = pd.read_csv(summary_path)
+    if not args.include_ablation and "retrieval_method" in summary.columns:
+        # The thesis figures are the balanced 4x4 design; keep E17-E24 out by
+        # default so the ablation does not distort the heatmap/interaction plot.
+        summary = summary[summary["retrieval_method"].isin(BASE_RETRIEVAL_METHODS)]
     try:
         figures = generate_all(summary, Path(args.out_dir), metric=args.metric)
     except PlotError as exc:

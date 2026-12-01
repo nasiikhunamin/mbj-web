@@ -23,6 +23,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from rag_service.config import (  # noqa: E402
+    expected_ablation_matrix,
     expected_experiment_matrix,
     validate_configs,
 )
@@ -42,15 +43,22 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    expected = expected_experiment_matrix()
+    base = expected_experiment_matrix()
+    ablation = expected_ablation_matrix()
     errors = validate_configs(args.config_dir)
 
-    print("Experiment matrix:")
+    print("Experiment matrix (4x4 base design):")
     print(f"  {'Code':<6}{'Chunking':<18}{'Retrieval':<16}Rerank")
-    for code in sorted(expected):
-        chunking, retrieval = expected[code]
+    for code in sorted(base):
+        chunking, retrieval = base[code]
         rerank = "yes" if retrieval == "hybrid_rerank" else "no"
         print(f"  {code:<6}{chunking:<18}{retrieval:<16}{rerank}")
+
+    print("\nTier-2 reranker ablation (optional full set A = E17-E24):")
+    print(f"  {'Code':<6}{'Chunking':<18}{'Retrieval':<16}Rerank")
+    for code in sorted(ablation):
+        chunking, retrieval = ablation[code]
+        print(f"  {code:<6}{chunking:<18}{retrieval:<16}yes")
 
     if errors:
         print("\nINVALID CONFIGURATION")
@@ -58,7 +66,9 @@ def main() -> int:
             print(f"  - {error}")
         return 1
 
-    print(f"\nOK: {len(expected)} experiment configurations are valid.")
+    print(
+        f"\nOK: {len(base)} base + {len(ablation)} ablation configurations are valid."
+    )
     return 0
 
 

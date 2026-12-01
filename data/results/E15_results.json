@@ -4,7 +4,7 @@
   {
    "id": "gt-001",
    "question": "Apa itu Certificate of Eligibility (CoE) dan siapa yang mengeluarkannya?",
-   "answer": "Certificate of Eligibility (CoE) adalah sertifikasi yang diterbitkan oleh Ministry of Justice Jepang sebagai bukti bahwa seseorang layak untuk menetap di Jepang dalam jangka waktu tertentu. CoE bukan merupakan visa dan harus dibawa ke kedutaan Jepang di negara asal pendaftar untuk dapat diterbitkannya visa dalam paspor. CoE juga merupakan dokumen yang dikeluarkan oleh Otoritas Imigrasi Jepang sebagai tanda bahwa orang asing boleh memasuki Jepang sesuai dengan tujuan/peruntukan yang diajukannya, dan dokumen ini hanya diperlukan jika orang asing tersebut berada di luar wilayah Jepang. [Sumber: Informasi Sertifikasi CoE]",
+   "answer": "Certificate of Eligibility (CoE) adalah sertifikasi yang diterbitkan oleh Ministry of Justice Jepang sebagai bukti bahwa seseorang layak untuk menetap di Jepang dalam jangka waktu tertentu. CoE bukan merupakan visa dan harus dibawa ke kedutaan Jepang di negara asal pendaftar untuk dapat diterbitkannya visa dalam paspor. CoE juga merupakan dokumen yang dikeluarkan oleh Otoritas Imigrasi Jepang sebagai tanda bahwa orang asing boleh memasuki Jepang sesuai dengan tujuan/peruntukan yang diajukannya, dan dokumen ini menjadi syarat wajib ketika bekerja di Jepang. [Sumber: Informasi Sertifikasi CoE]",
    "contexts": [
     "Apa itu Certificate of Eligibility (CoE)?",
     "Certificate of Eligibility (CoE)",
@@ -47,7 +47,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 282,
-   "latency_ms": 2883.288144999824,
+   "latency_ms": 5906.868951002252,
    "category": "factual",
    "source_type": "web",
    "is_out_of_scope": false
@@ -99,7 +99,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 382,
-   "latency_ms": 2623.748476999026,
+   "latency_ms": 6377.477740999893,
    "category": "factual",
    "source_type": "web",
    "is_out_of_scope": false
@@ -107,7 +107,7 @@
   {
    "id": "gt-003",
    "question": "Apa itu JFT-Basic dan apa acuan kerangkanya?",
-   "answer": "Berdasarkan konteks dokumen resmi yang tersedia:\n\nJFT Basic (Japan Foundation Test for Basic Japanese) merupakan Ujian Bahasa Jepang Dasar yang berfungsi sebagai tolak ukur untuk orang asing yang akan masuk ke negara Jepang dengan tujuan untuk bekerja. Penilaian kualifikasi bahasa Jepang ini diperlukan dalam hal berkomunikasi dalam kegiatan sehari-hari bagi para pekerja asing selama tinggal di Jepang.\n\nJFT Basic akan diterapkan sebagai ujian yang mengukur standar kemampuan bahasa Jepang yang diperlukan untuk memperoleh status izin tinggal sebagai \"Pekerja Berketerampilan Khusus No.1\" yang diberlakukan sejak 1 April 2019.\n\n[Sumber: Informasi Sertifikasi JFT]",
+   "answer": "Berdasarkan dokumen resmi yang tersedia, JFT Basic (Japan Foundation Test for Basic Japanese) merupakan Ujian Bahasa Jepang Dasar yang berfungsi sebagai tolak ukur untuk orang asing yang akan masuk ke negara Jepang dengan tujuan untuk bekerja. Penilaian kualifikasi bahasa Jepang ini diperlukan dalam hal berkomunikasi dalam kegiatan sehari-hari bagi para pekerja asing selama tinggal di Jepang. JFT Basic akan diterapkan sebagai ujian yang mengukur standar kemampuan bahasa Jepang yang diperlukan untuk memperoleh status izin tinggal sebagai \"Pekerja Berketerampilan Khusus No.1\" yang diberlakukan sejak 1 April 2019.\n\n[Sumber: Informasi Sertifikasi JFT]",
    "contexts": [
     "JFT Basic (Japan Foundation Test for Basic Japanese).",
     "Japan Foundation Test for Basic Japanese (JFT)",
@@ -150,7 +150,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 169,
-   "latency_ms": 3375.3232569979446,
+   "latency_ms": 6511.894352996023,
    "category": "factual",
    "source_type": "web",
    "is_out_of_scope": false
@@ -158,7 +158,7 @@
   {
    "id": "gt-004",
    "question": "Sejak kapan JFT-Basic diterapkan dan untuk keperluan apa?",
-   "answer": "JFT Basic diterapkan sebagai ujian yang mengukur standar kemampuan bahasa Jepang yang diperlukan untuk memperoleh status izin tinggal sebagai \"Pekerja Berketerampilan Khusus No.1\", yang diberlakukan sejak 1 April 2019. Ujian ini merupakan Ujian Bahasa Jepang Dasar yang berfungsi sebagai tolak ukur bagi orang asing yang akan masuk ke Jepang dengan tujuan bekerja, di mana penilaian kualifikasi bahasa Jepang diperlukan untuk berkomunikasi dalam kegiatan sehari-hari selama tinggal di Jepang.\n\n[Sumber: Informasi Sertifikasi JFT]",
+   "answer": "JFT Basic diterapkan sebagai ujian yang mengukur standar kemampuan bahasa Jepang yang diperlukan untuk memperoleh status izin tinggal sebagai \"Pekerja Berketerampilan Khusus No.1\", yang diberlakukan sejak 1 April 2019. Ujian ini merupakan Ujian Bahasa Jepang Dasar yang berfungsi sebagai tolak ukur untuk orang asing yang akan masuk ke negara Jepang dengan tujuan untuk bekerja, di mana penilaian kualifikasi bahasa Jepang ini diperlukan dalam hal berkomunikasi dalam kegiatan sehari-hari bagi para pekerja asing selama tinggal di Jepang.\n\n[Sumber: Informasi Sertifikasi JFT]",
    "contexts": [
     "JFT Basic akan diterapkan sebagai ujian yang mengukur standar kemampuan bahasa Jepang yang diperlukan untuk memperoleh status izin tinggal sebagai ”Pekerja Berketerampilan Khusus No.1” yang diberlakukan sejak 1 April 2019.",
     "JFT Basic (Japan Foundation Test for Basic Japanese).",
@@ -201,7 +201,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 169,
-   "latency_ms": 2525.5616640024527,
+   "latency_ms": 7455.911637000099,
    "category": "factual",
    "source_type": "web",
    "is_out_of_scope": false
@@ -209,7 +209,7 @@
   {
    "id": "gt-005",
    "question": "Apa itu SSW (Specified Skilled Worker)?",
-   "answer": "SSW (Specified Skilled Worker) adalah status izin tinggal yang diberikan kepada pekerja asing yang ingin bekerja di Jepang. SSW merupakan kebijakan keimigrasian yang diresmikan oleh pemerintah Jepang pada April 2019. Program ini juga dikenal dengan sebutan Tokutei Ginou dan menawarkan beragam bidang pekerjaan yang dapat dipilih sesuai keterampilan dan minat peserta.\n\n[Sumber: Informasi Sertifikasi SSW; Prospek Karir]",
+   "answer": "SSW (Specified Skilled Worker) adalah status izin tinggal yang diberikan kepada pekerja asing yang ingin bekerja di Jepang. SSW merupakan kebijakan keimigrasian yang diresmikan oleh pemerintah Jepang pada April 2019. Program ini juga dikenal dengan sebutan Tokutei Ginou dan membuka jalan menarik menuju masa depan bagi tenaga kerja Indonesia yang ingin berkarier di Jepang, dengan beragam bidang pekerjaan yang dapat dipilih sesuai keterampilan dan minat peserta.\n\n[Sumber: Informasi Sertifikasi SSW; Prospek Karir]",
    "contexts": [
     "Specified Skilled Worker (SSW)",
     "SSW (Specified Skilled Workers) adalah status izin tinggal yang diberikan kepada pekerja asing yang ingin bekerja di Jepang. SSW merupakan kebijakan keimigrasian yang diresmikan oleh pemerintah Jepang pada April 2019.",
@@ -253,7 +253,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 192,
-   "latency_ms": 2907.548899001995,
+   "latency_ms": 6153.126406999945,
    "category": "factual",
    "source_type": "web",
    "is_out_of_scope": false
@@ -261,7 +261,7 @@
   {
    "id": "gt-006",
    "question": "Apa saja persyaratan untuk mendapatkan status SSW?",
-   "answer": "Berdasarkan konteks dokumen yang tersedia, disebutkan bahwa untuk mendapatkan status SSW, Anda harus memenuhi syarat-syarat tertentu. Namun, rincian syarat-syarat tersebut tidak tercantum secara eksplisit dalam konteks yang diberikan.\n\nAdapun informasi yang tersedia terkait persyaratan SSW adalah sebagai berikut:\n- Wajib lulus JLPT N4 atau JFT-Basic A2 (syarat bahasa).\n- Wajib lulus ujian keterampilan khusus sesuai bidang.\n\nMaaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp.\n\n[Sumber: Informasi Sertifikasi SSW; Perbandingan Magang Ssw]",
+   "answer": "Berdasarkan konteks dokumen yang tersedia, disebutkan bahwa untuk mendapatkan status SSW, Anda harus memenuhi syarat-syarat tertentu. Namun, rincian syarat-syarat tersebut tidak tercantum secara eksplisit dalam konteks yang diberikan.\n\nMaaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp.\n\n[Sumber: Informasi Sertifikasi SSW]",
    "contexts": [
     "SSW (Specified Skilled Workers) adalah status izin tinggal yang diberikan kepada pekerja asing yang ingin bekerja di Jepang. SSW merupakan kebijakan keimigrasian yang diresmikan oleh pemerintah Jepang pada April 2019.",
     "Untuk mendapatkan status SSW, Anda harus memenuhi syarat-syarat berikut:",
@@ -303,7 +303,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 528,
-   "latency_ms": 3420.7403020009224,
+   "latency_ms": 5424.670676002279,
    "category": "factual",
    "source_type": "web",
    "is_out_of_scope": false
@@ -311,7 +311,7 @@
   {
    "id": "gt-007",
    "question": "Sertifikat bahasa apa yang memenuhi syarat bahasa SSW?",
-   "answer": "Maaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp. [Sumber: Informasi Sertifikasi SSW]",
+   "answer": "Berdasarkan konteks dokumen yang tersedia, disebutkan bahwa status SSW mensyaratkan kemampuan bahasa Jepang (JLPT N4/JFT-Basic). Selain itu, peserta yang menyelesaikan magang teknis (ii) dapat dibebaskan dari ujian bahasa bila melanjutkan ke bidang yang sesuai.\n\nMaaf, informasi lebih rinci mengenai sertifikat bahasa lain yang memenuhi syarat bahasa SSW tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp.\n\n[Sumber: Perbandingan Magang Ssw]",
    "contexts": [
     "Untuk mendapatkan status SSW, Anda harus memenuhi syarat-syarat berikut:",
     "Persyaratan SSW",
@@ -346,14 +346,16 @@
      "rank": 5
     }
    ],
-   "sources": [],
+   "sources": [
+    "Perbandingan Magang Ssw"
+   ],
    "retrieved_sources": [
     "Informasi Sertifikasi SSW",
     "Perbandingan Magang Ssw"
    ],
-   "is_refusal": true,
+   "is_refusal": false,
    "context_tokens": 544,
-   "latency_ms": 4856.653702001495,
+   "latency_ms": 5728.751589005697,
    "category": "factual",
    "source_type": "web",
    "is_out_of_scope": false
@@ -361,7 +363,7 @@
   {
    "id": "gt-008",
    "question": "Apakah pemegang visa SSW punya hak yang sama dengan pekerja Jepang?",
-   "answer": "Ya. Berdasarkan konteks dokumen resmi, pemegang visa SSW (Tokutei Ginou) memiliki hak dan kewajiban yang sama dengan pekerja Jepang, termasuk gaji dan asuransi. Hal ini juga ditegaskan bahwa pekerja Tokutei Ginou diakui sebagai pekerja dengan gaji, jam kerja, dan hak setara pekerja Jepang lokal, termasuk asuransi dan tunjangan.\n\n[Sumber: Informasi Sertifikasi SSW; Perbandingan Magang Ssw]",
+   "answer": "Ya. Berdasarkan dokumen resmi yang tersedia, pemegang visa SSW (Tokutei Ginou) memiliki hak dan kewajiban yang sama dengan pekerja Jepang, termasuk gaji dan asuransi. Hal ini juga ditegaskan bahwa pekerja Tokutei Ginou diakui sebagai pekerja dengan gaji, jam kerja, dan hak setara pekerja Jepang lokal, termasuk asuransi dan tunjangan.\n\n[Sumber: Informasi Sertifikasi SSW; Perbandingan Magang Ssw]",
    "contexts": [
     "Pemegang visa SSW memiliki hak dan kewajiban yang sama dengan pekerja Jepang, termasuk gaji dan asuransi.",
     "SSW (Specified Skilled Workers) adalah status izin tinggal yang diberikan kepada pekerja asing yang ingin bekerja di Jepang. SSW merupakan kebijakan keimigrasian yang diresmikan oleh pemerintah Jepang pada April 2019.",
@@ -405,7 +407,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1289,
-   "latency_ms": 2472.9342380014714,
+   "latency_ms": 5001.926823002577,
    "category": "factual",
    "source_type": "web",
    "is_out_of_scope": false
@@ -459,7 +461,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 743,
-   "latency_ms": 2098.5681999991357,
+   "latency_ms": 5106.051603994274,
    "category": "factual",
    "source_type": "web",
    "is_out_of_scope": false
@@ -467,7 +469,7 @@
   {
    "id": "gt-010",
    "question": "Berapa level yang dimiliki JLPT dan level mana yang paling dasar?",
-   "answer": "JLPT memiliki 5 level, yaitu N1, N2, N3, N4, dan N5. Level yang paling dasar adalah N5, sedangkan N1 adalah level tertinggi dan paling sulit.\n\n[Sumber: Informasi Sertifikasi JLPT, Panduan Sertifikasi Jlpt]",
+   "answer": "JLPT memiliki 5 level, yaitu N1, N2, N3, N4, dan N5. Level yang paling dasar adalah N5, sedangkan level tertinggi dan paling sulit adalah N1.\n\n[Sumber: Informasi Sertifikasi JLPT]",
    "contexts": [
     "N5 adalah level terendah dan N1 adalah level tertinggi dan yang paling sulit, ini sebagai patokan untuk penentuan level JLPT.\nBerikut penjalasan masing – masing level :",
     "Dalam tingkatan level kemampuan JLPT terdapat 5 level yaitu N1, N2, N3, N4 dan N5.",
@@ -503,7 +505,7 @@
     }
    ],
    "sources": [
-    "Informasi Sertifikasi JLPT, Panduan Sertifikasi Jlpt"
+    "Informasi Sertifikasi JLPT"
    ],
    "retrieved_sources": [
     "Informasi Sertifikasi JLPT",
@@ -512,7 +514,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 526,
-   "latency_ms": 1834.5498849994328,
+   "latency_ms": 5644.341613995493,
    "category": "factual",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -520,7 +522,7 @@
   {
    "id": "gt-011",
    "question": "Apakah sertifikat JLPT punya masa berlaku?",
-   "answer": "Berdasarkan dokumen resmi yang tersedia, sertifikat JLPT tidak memiliki masa berlaku. Sertifikat JLPT berlaku seumur hidup, tanpa masa kedaluwarsa.\n\n[Sumber: Panduan Sertifikasi Jlpt]",
+   "answer": "Tidak. Sertifikat JLPT berlaku seumur hidup.\n\n[Sumber: Panduan Sertifikasi Jlpt]",
    "contexts": [
     "Apa Manfaat Sertifikat JLPT?",
     "Kegunaan sertifikat JLPT sesuai dengan levelnya yaitu sebagai berikut:\nN1 : Bekerja di jepang dan perusahaan Jepang di Indoesia\nN2 : Sebagai persyaratan Beasiswa atau melamar pekerjaan di Jepang\nN3 : persyaratan melamar pekerjaan atau Magang di Jepang\nN4-N5 : Masuk sekolah bahasa di Jepang",
@@ -564,7 +566,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 947,
-   "latency_ms": 2113.3492090011714,
+   "latency_ms": 4851.3548170012655,
    "category": "factual",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -619,7 +621,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 374,
-   "latency_ms": 1814.9211599993578,
+   "latency_ms": 4561.736263996863,
    "category": "factual",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -627,7 +629,7 @@
   {
    "id": "gt-013",
    "question": "Apa itu LPK Matahari Bulan Jepang Indonesia?",
-   "answer": "LPK Matahari Bulan Jepang Indonesia adalah lembaga pelatihan yang memberikan kesempatan bagi para calon peserta untuk mengikuti program magang di Jepang. Kami membantu peserta dalam proses seleksi, pelatihan bahasa Jepang, dan mempersiapkan semua dokumen untuk keberangkatan. Selain itu, LPK Matahari Bulan Jepang Indonesia merupakan lembaga pendidikan Bahasa Jepang dan pelatihan kerja untuk mempersiapkan tenaga kerja yang handal, khususnya ke Jepang, yang didirikan sejak 20 Mei 2023 dan telah mendapatkan izin usaha dari Kementerian Ketenagakerjaan RI pada tahun 2023.\n\n[Sumber: Frequently Asked Question; Profil Lembaga]",
+   "answer": "LPK Matahari Bulan Jepang Indonesia adalah lembaga pelatihan yang memberikan kesempatan bagi para calon peserta untuk mengikuti program magang di Jepang. Lembaga ini membantu peserta dalam proses seleksi, pelatihan bahasa Jepang, dan mempersiapkan semua dokumen untuk keberangkatan. Selain itu, LPK Matahari Bulan Jepang Indonesia merupakan lembaga pendidikan Bahasa Jepang dan pelatihan kerja untuk mempersiapkan tenaga kerja yang handal, khususnya ke Jepang, yang didirikan sejak 20 Mei 2023 dan telah mendapatkan izin usaha dari Kementerian Ketenagakerjaan RI pada tahun 2023.\n\n[Sumber: Frequently Asked Question; Ikuti Kelas, Bayar Setelah Kerja di Jepang!; Profil Lembaga]",
    "contexts": [
     "Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?",
     "Pertanyaan: Apa itu LPK Matahari Bulan Jepang Indonesia?\nJawaban: LPK Matahari Bulan Jepang Indonesia adalah lembaga pelatihan yang memberikan kesempatan bagi para calon peserta untuk mengikuti program magang di Jepang. Kami membantu peserta dalam proses seleksi, pelatihan bahasa Jepang, dan mempersiapkan semua dokumen untuk keberangkatan.",
@@ -663,7 +665,7 @@
     }
    ],
    "sources": [
-    "Frequently Asked Question; Profil Lembaga"
+    "Frequently Asked Question; Ikuti Kelas, Bayar Setelah Kerja di Jepang!; Profil Lembaga"
    ],
    "retrieved_sources": [
     "Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?",
@@ -673,7 +675,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 353,
-   "latency_ms": 2501.8660449968593,
+   "latency_ms": 5512.877875997219,
    "category": "factual",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -681,7 +683,7 @@
   {
    "id": "gt-014",
    "question": "Siapa saja yang bisa mendaftar program magang di LPK MBJ Indonesia?",
-   "answer": "Program magang di LPK Matahari Bulan Jepang Indonesia terbuka bagi Warga Negara Indonesia yang memiliki usia 18 hingga 30 tahun, berpendidikan minimal SMA/SMK, dan memiliki niat untuk belajar dan bekerja di Jepang.\n\n[Sumber: Faq Publik / Frequently Asked Question]",
+   "answer": "Program magang di LPK Matahari Bulan Jepang Indonesia terbuka bagi Warga Negara Indonesia yang berusia 18 hingga 30 tahun, berpendidikan minimal SMA/SMK, serta memiliki niat untuk belajar dan bekerja di Jepang. Syarat lainnya meliputi sehat jasmani dan rohani, mampu berkomunikasi dalam bahasa Indonesia dan dasar bahasa Jepang, serta tidak memiliki riwayat kriminal.\n\n[Sumber: Faq Publik]",
    "contexts": [
     "2. Berkas diperiksa kelengkapan dan keabsahannya.\n3. Berkas yang belum lengkap diminta dilengkapi sesuai tenggat.\n4. Setelah berkas dinyatakan lengkap, peserta mengikuti tahapan seleksi berikutnya.\nD. Catatan\n Kelengkapan dan kebenaran dokumen menentukan kelancaran proses seleksi dan\nkeberangkatan.\n Dokumen yang tidak valid atau dipalsukan dapat menggugurkan peserta.\n Daftar ini bersifat umum; LPK dapat menambahkan persyaratan lain sesuai kebijakan\ndan ketentuan perusahaan penerima.\nSumber & Acuan\n Halaman publik website LPK MBJ Indonesia — FAQ (syarat program magang).\n Halaman publik website LPK MBJ Indonesia — Informasi dan Alur Pendaftaran Peserta.",
     "Frequently Asked Questions (FAQ) —\nLPK MBJ Indonesia\nPertanyaan yang Sering Ditanyakan\n1. Apa itu LPK Matahari Bulan Jepang Indonesia?\nLPK Matahari Bulan Jepang Indonesia adalah lembaga pelatihan yang memberikan\nkesempatan bagi para calon peserta untuk mengikuti program magang di Jepang. Kami\nmembantu peserta dalam proses seleksi, pelatihan bahasa Jepang, dan mempersiapkan\nsemua dokumen untuk keberangkatan.\n2. Siapa yang bisa mendaftar untuk program magang ini?\nProgram magang ini terbuka bagi warga negara Indonesia yang memiliki usia 18 hingga 30\ntahun, berpendidikan minimal SMA/SMK, dan memiliki niat untuk belajar dan bekerja di\nJepang.\n3. Apa saja syarat untuk mengikuti program magang?\nWarga Negara Indonesia; Usia 18–30 tahun; Pendidikan minimal SMA/SMK; Sehat jasmani\ndan rohani; Mampu berkomunikasi dalam bahasa Indonesia dan dasar bahasa Jepang; Tidak\nmemiliki riwayat kriminal.\n4. Bagaimana cara mendaftar ke LPK Matahari Bulan Jepang Indonesia?\nAnda bisa mendaftar secara online melalui WhatsApp kami atau datang langsung ke kantor\nkami untuk mengisi formulir pendaftaran dan mengikuti tahapan seleksi yang sudah kami\ntentukan.\n5. Berapa lama waktu proses dari pendaftaran hingga keberangkatan?\nProses dari pendaftaran hingga keberangkatan biasanya memakan waktu sekitar 6–12\nbulan, tergantung pada berbagai faktor seperti proses seleksi, pelatihan bahasa Jepang, dan\npengurusan dokumen.\n6. Apakah peserta mendapatkan pelatihan bahasa Jepang?\nYa, peserta program magang di LPK Matahari Bulan Jepang Indonesia akan mendapatkan\npelatihan bahasa Jepang dasar. Pelatihan ini bertujuan agar peserta dapat berkomunikasi\ndengan baik di Jepang dan memudahkan adaptasi di tempat magang.\n7. Apakah LPK Matahari Bulan Jepang Indonesia memberikan bantuan untuk\npengurusan visa?\nYa, kami membantu peserta dalam proses pengajuan visa, termasuk pengurusan Certificate\nof Eligibility (CoE) dan paspor untuk keberangkatan ke Jepang.",
@@ -717,7 +719,7 @@
     }
    ],
    "sources": [
-    "Faq Publik / Frequently Asked Question"
+    "Faq Publik"
    ],
    "retrieved_sources": [
     "Persyaratan Dokumen",
@@ -727,7 +729,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 988,
-   "latency_ms": 2559.2775420009275,
+   "latency_ms": 5225.868834997527,
    "category": "factual",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -779,7 +781,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 307,
-   "latency_ms": 2928.653162998671,
+   "latency_ms": 4813.12828699447,
    "category": "factual",
    "source_type": "web",
    "is_out_of_scope": false
@@ -787,7 +789,7 @@
   {
    "id": "gt-016",
    "question": "Apa saja tahapan yang dilalui peserta mulai dari pendaftaran hingga memulai magang di Jepang?",
-   "answer": "Berdasarkan dokumen resmi, tahapan yang dilalui peserta mulai dari pendaftaran hingga memulai magang di Jepang terdiri dari 9 tahap sebagai berikut:\n\n1. Registration (Pendaftaran) — pengisian data pribadi dan informasi awal.\n2. Interview & Psikotes Pertama — wawancara awal dan penilaian kesiapan mental.\n3. Medical Check Up Pertama — pemeriksaan kesehatan awal.\n4. Belajar Bahasa Jepang, Peraturan, dan Etika — pelatihan bahasa, aturan, dan etika Jepang.\n5. Interview Rekrutmen dengan Perusahaan — wawancara langsung dengan perusahaan penerima.\n6. Aplikasi Paspor, CoE, dan Visa — pengurusan dokumen perjalanan dan izin tinggal.\n7. Medical Check Up Sebelum Keberangkatan — pemeriksaan kesehatan lanjutan.\n8. Orientasi & Keberangkatan — pembekalan akhir dan pemberangkatan.\n9. Memulai Magang Teknis di Jepang — mulai bekerja di perusahaan penempatan.\n\n[Sumber: Panduan Pendaftaran]",
+   "answer": "Berdasarkan dokumen resmi, tahapan yang dilalui peserta mulai dari pendaftaran hingga memulai magang di Jepang terdiri dari 9 tahap yang disusun berurutan, yaitu:\n\n1. **Registration (Pendaftaran)** — Pengisian data pribadi dan informasi awal.\n2. **Interview & Psikotes Pertama** — Wawancara awal dan penilaian kesiapan mental.\n3. **Medical Check Up Pertama** — Pemeriksaan kesehatan awal.\n4. **Belajar Bahasa Jepang, Peraturan, dan Etika** — Pelatihan bahasa, aturan, dan etika Jepang.\n5. **Interview Rekrutmen dengan Perusahaan** — Wawancara langsung dengan perusahaan penerima.\n6. **Aplikasi Paspor, CoE, dan Visa** — Pengurusan dokumen perjalanan dan izin tinggal.\n7. **Medical Check Up Sebelum Keberangkatan** — Pemeriksaan kesehatan lanjutan.\n8. **Orientasi & Keberangkatan** — Pembekalan akhir dan pemberangkatan.\n9. **Memulai Magang Teknis di Jepang** — Mulai bekerja di perusahaan penempatan.\n\nPeserta wajib menyelesaikan setiap tahap sebelum melanjutkan ke tahap berikutnya. Proses dari pendaftaran hingga keberangkatan umumnya memakan waktu sekitar 6–12 bulan.\n\n[Sumber: Panduan Pendaftaran; Informasi dan Alur Pendaftaran Peserta]",
    "contexts": [
     "Panduan dan Alur Pendaftaran Peserta\nTentang Panduan Ini\nPanduan ini menjelaskan langkah-langkah pelatihan dan pemagangan ke Jepang bagi calon\npeserta, mulai dari pendaftaran sampai memulai magang teknis di Jepang. Alur disusun\nberurutan; peserta wajib menyelesaikan setiap tahap sebelum melanjutkan ke tahap\nberikutnya.\nRingkasan Alur (9 Tahap)\nTahap Nama Tahap Ringkasan\n1 Registration (Pendaftaran) Pengisian data pribadi dan\ninformasi awal\n2 Interview & Psikotes Wawancara awal dan\nPertama penilaian kesiapan mental\n3 Medical Check Up Pertama Pemeriksaan kesehatan\nawal\n4 Belajar Bahasa Jepang, Pelatihan bahasa, aturan,\nPeraturan, dan Etika dan etika Jepang\n5 Interview Rekrutmen Wawancara langsung\ndengan Perusahaan dengan perusahaan\npenerima\n6 Aplikasi Paspor, CoE, dan Pengurusan dokumen\nVisa perjalanan dan izin tinggal\n7 Medical Check Up Sebelum Pemeriksaan kesehatan\nKeberangkatan lanjutan\n8 Orientasi & Keberangkatan Pembekalan akhir dan\npemberangkatan\n9 Memulai Magang Teknis di Mulai bekerja di\nJepang perusahaan penempatan\nRincian Tiap Tahap\nTahap 1 — Registration (Pendaftaran)\nCalon peserta melakukan pendaftaran di LPK Matahari Bulan Jepang Indonesia. Pendaftaran\nmencakup pengisian data pribadi dan informasi yang dibutuhkan untuk memulai proses\nseleksi dan persiapan keberangkatan.",
     "Tahap 2 — Interview dan Psikotes Pertama dengan LPK\nSetelah pendaftaran, calon peserta menjalani wawancara awal dan psikotes untuk menilai\nkesiapan mental dan kecocokan dengan program magang. Tahap ini memastikan peserta\nmemiliki kemampuan yang diperlukan untuk bekerja di Jepang.\nTahap 3 — Medical Check Up Pertama\nTahap ini melibatkan pemeriksaan kesehatan awal untuk memastikan calon peserta dalam\nkondisi fisik yang baik dan tidak memiliki penyakit yang dapat menghalangi keberangkatan\natau kelancaran magang di Jepang.\nTahap 4 — Belajar Bahasa Jepang, Peraturan, dan Etika di Jepang\nSetelah lolos seleksi awal, peserta mengikuti pelatihan bahasa Jepang dasar serta\npembelajaran peraturan dan etika yang berlaku di Jepang. Ini penting agar peserta dapat\nberadaptasi dengan kehidupan dan budaya kerja di Jepang.\nTahap 5 — Interview Rekrutmen dengan Perusahaan\nPeserta menghadapi wawancara langsung dengan perusahaan yang akan mempekerjakan\nmereka selama magang di Jepang. Proses ini menilai kesesuaian peserta dengan kebutuhan\nperusahaan dan menentukan penempatan kerja yang sesuai.\nTahap 6 — Aplikasi Paspor, CoE, dan Visa\nSetelah diterima perusahaan, peserta mengajukan aplikasi paspor, Certificate of Eligibility\n(CoE), dan visa magang. Proses ini penting untuk memperoleh izin resmi tinggal dan\nbekerja di Jepang selama periode magang.\nTahap 7 — Medical Check Up Sebelum Keberangkatan\nSebelum keberangkatan, peserta menjalani pemeriksaan kesehatan lanjutan untuk\nmemastikan kondisi fisik prima. Hal ini juga memenuhi persyaratan kesehatan yang\nditetapkan pihak imigrasi Jepang.\nTahap 8 — Orientasi Sebelum Keberangkatan & Berangkat\nPeserta mendapatkan orientasi mengenai kehidupan dan pekerjaan di Jepang, termasuk\ninformasi penting terkait keberangkatan: penerbangan, kedatangan di Jepang, dan\npengaturan tempat tinggal. Setelah orientasi, peserta diberangkatkan ke Jepang.\nTahap 9 — Memulai Magang Teknis di Jepang\nSetelah tiba di Jepang, peserta memulai program magang teknis sesuai bidang yang\nditentukan. Mereka bekerja di perusahaan yang sudah ditempatkan dan memperdalam\nketerampilan teknis serta pengalaman kerja di Jepang.\nEstimasi Waktu\nProses dari pendaftaran hingga keberangkatan umumnya memakan waktu sekitar 6–12\nbulan, tergantung proses seleksi, pelatihan bahasa Jepang, dan pengurusan dokumen.",
@@ -823,7 +825,7 @@
     }
    ],
    "sources": [
-    "Panduan Pendaftaran"
+    "Panduan Pendaftaran; Informasi dan Alur Pendaftaran Peserta"
    ],
    "retrieved_sources": [
     "Panduan Pendaftaran",
@@ -832,7 +834,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1923,
-   "latency_ms": 3269.2433219999657,
+   "latency_ms": 7660.260269003629,
    "category": "procedural",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -885,7 +887,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1614,
-   "latency_ms": 1928.8495729997521,
+   "latency_ms": 4943.92367600085,
    "category": "procedural",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -937,7 +939,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1543,
-   "latency_ms": 1846.8382160026522,
+   "latency_ms": 4876.212922004925,
    "category": "procedural",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -990,7 +992,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1187,
-   "latency_ms": 1984.8914760004845,
+   "latency_ms": 5134.43790400197,
    "category": "procedural",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -998,7 +1000,7 @@
   {
    "id": "gt-020",
    "question": "Apa yang dilakukan pada tahap orientasi sebelum keberangkatan?",
-   "answer": "Pada tahap orientasi sebelum keberangkatan, peserta mendapatkan orientasi mengenai kehidupan dan pekerjaan di Jepang. Orientasi ini juga mencakup informasi penting terkait keberangkatan, seperti penerbangan, kedatangan di Jepang, dan pengaturan tempat tinggal. Setelah orientasi, peserta akan diberangkatkan ke Jepang. Selain itu, orientasi pra-keberangkatan juga mencakup pelatihan tentang kehidupan di Jepang, manajemen keuangan, dan adaptasi lingkungan.\n\n[Sumber: Informasi dan Alur Pendaftaran Peserta; Panduan Pendaftaran; Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?]",
+   "answer": "Pada tahap orientasi sebelum keberangkatan, peserta mendapatkan orientasi mengenai kehidupan dan pekerjaan di Jepang. Orientasi ini juga mencakup informasi penting terkait keberangkatan, seperti penerbangan, kedatangan di Jepang, dan pengaturan tempat tinggal. Setelah orientasi, peserta akan diberangkatkan ke Jepang. Selain itu, pelatihan orientasi pra-keberangkatan juga mencakup materi tentang kehidupan di Jepang, manajemen keuangan, dan adaptasi lingkungan.\n\n[Sumber: Informasi dan Alur Pendaftaran Peserta; Panduan Pendaftaran; Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?]",
    "contexts": [
     "🎯\nOrientasi Pra-Keberangkatan:\nPelatihan tentang kehidupan di Jepang, manajemen keuangan, dan adaptasi lingkungan.",
     "Tahap 2 — Interview dan Psikotes Pertama dengan LPK\nSetelah pendaftaran, calon peserta menjalani wawancara awal dan psikotes untuk menilai\nkesiapan mental dan kecocokan dengan program magang. Tahap ini memastikan peserta\nmemiliki kemampuan yang diperlukan untuk bekerja di Jepang.\nTahap 3 — Medical Check Up Pertama\nTahap ini melibatkan pemeriksaan kesehatan awal untuk memastikan calon peserta dalam\nkondisi fisik yang baik dan tidak memiliki penyakit yang dapat menghalangi keberangkatan\natau kelancaran magang di Jepang.\nTahap 4 — Belajar Bahasa Jepang, Peraturan, dan Etika di Jepang\nSetelah lolos seleksi awal, peserta mengikuti pelatihan bahasa Jepang dasar serta\npembelajaran peraturan dan etika yang berlaku di Jepang. Ini penting agar peserta dapat\nberadaptasi dengan kehidupan dan budaya kerja di Jepang.\nTahap 5 — Interview Rekrutmen dengan Perusahaan\nPeserta menghadapi wawancara langsung dengan perusahaan yang akan mempekerjakan\nmereka selama magang di Jepang. Proses ini menilai kesesuaian peserta dengan kebutuhan\nperusahaan dan menentukan penempatan kerja yang sesuai.\nTahap 6 — Aplikasi Paspor, CoE, dan Visa\nSetelah diterima perusahaan, peserta mengajukan aplikasi paspor, Certificate of Eligibility\n(CoE), dan visa magang. Proses ini penting untuk memperoleh izin resmi tinggal dan\nbekerja di Jepang selama periode magang.\nTahap 7 — Medical Check Up Sebelum Keberangkatan\nSebelum keberangkatan, peserta menjalani pemeriksaan kesehatan lanjutan untuk\nmemastikan kondisi fisik prima. Hal ini juga memenuhi persyaratan kesehatan yang\nditetapkan pihak imigrasi Jepang.\nTahap 8 — Orientasi Sebelum Keberangkatan & Berangkat\nPeserta mendapatkan orientasi mengenai kehidupan dan pekerjaan di Jepang, termasuk\ninformasi penting terkait keberangkatan: penerbangan, kedatangan di Jepang, dan\npengaturan tempat tinggal. Setelah orientasi, peserta diberangkatkan ke Jepang.\nTahap 9 — Memulai Magang Teknis di Jepang\nSetelah tiba di Jepang, peserta memulai program magang teknis sesuai bidang yang\nditentukan. Mereka bekerja di perusahaan yang sudah ditempatkan dan memperdalam\nketerampilan teknis serta pengalaman kerja di Jepang.\nEstimasi Waktu\nProses dari pendaftaran hingga keberangkatan umumnya memakan waktu sekitar 6–12\nbulan, tergantung proses seleksi, pelatihan bahasa Jepang, dan pengurusan dokumen.",
@@ -1043,7 +1045,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1516,
-   "latency_ms": 2438.6099580005975,
+   "latency_ms": 7557.800167000096,
    "category": "procedural",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1051,7 +1053,7 @@
   {
    "id": "gt-021",
    "question": "Bagaimana tahapan verifikasi dokumen pendaftaran peserta?",
-   "answer": "Berdasarkan dokumen resmi, tahapan verifikasi dokumen pendaftaran peserta adalah sebagai berikut:\n\n1. Peserta menyerahkan berkas pendaftaran kepada bagian administrasi.\n2. Berkas diperiksa kelengkapan dan keabsahannya.\n3. Berkas yang belum lengkap diminta dilengkapi sesuai tenggat.\n4. Setelah berkas dinyatakan lengkap, peserta mengikuti tahapan seleksi berikutnya.\n\nPerlu diperhatikan bahwa kelengkapan dan kebenaran dokumen menentukan kelancaran proses seleksi dan keberangkatan, serta dokumen yang tidak valid atau dipalsukan dapat menggugurkan peserta.\n\n[Sumber: Persyaratan Dokumen]",
+   "answer": "Berdasarkan dokumen resmi, tahapan verifikasi dokumen pendaftaran peserta adalah sebagai berikut:\n\n1. Peserta menyerahkan berkas pendaftaran kepada bagian administrasi.\n2. Berkas diperiksa kelengkapan dan keabsahannya.\n3. Berkas yang belum lengkap diminta dilengkapi sesuai tenggat.\n4. Setelah berkas dinyatakan lengkap, peserta mengikuti tahapan seleksi berikutnya.\n\nPerlu diketahui bahwa kelengkapan dan kebenaran dokumen menentukan kelancaran proses seleksi dan keberangkatan, serta dokumen yang tidak valid atau dipalsukan dapat menggugurkan peserta.\n\n[Sumber: Persyaratan Dokumen]",
    "contexts": [
     "Cara Mendaftar\nPeserta dapat mendaftar secara online (melalui WhatsApp resmi) atau datang langsung ke\nkantor untuk mengisi formulir pendaftaran dan mengikuti tahapan seleksi yang ditentukan.\nSumber & Acuan\n Halaman publik website LPK MBJ Indonesia — Informasi dan Alur Pendaftaran Peserta.\n Halaman publik website LPK MBJ Indonesia — Komunitas / FAQ.",
     "Panduan dan Alur Pendaftaran Peserta\nTentang Panduan Ini\nPanduan ini menjelaskan langkah-langkah pelatihan dan pemagangan ke Jepang bagi calon\npeserta, mulai dari pendaftaran sampai memulai magang teknis di Jepang. Alur disusun\nberurutan; peserta wajib menyelesaikan setiap tahap sebelum melanjutkan ke tahap\nberikutnya.\nRingkasan Alur (9 Tahap)\nTahap Nama Tahap Ringkasan\n1 Registration (Pendaftaran) Pengisian data pribadi dan\ninformasi awal\n2 Interview & Psikotes Wawancara awal dan\nPertama penilaian kesiapan mental\n3 Medical Check Up Pertama Pemeriksaan kesehatan\nawal\n4 Belajar Bahasa Jepang, Pelatihan bahasa, aturan,\nPeraturan, dan Etika dan etika Jepang\n5 Interview Rekrutmen Wawancara langsung\ndengan Perusahaan dengan perusahaan\npenerima\n6 Aplikasi Paspor, CoE, dan Pengurusan dokumen\nVisa perjalanan dan izin tinggal\n7 Medical Check Up Sebelum Pemeriksaan kesehatan\nKeberangkatan lanjutan\n8 Orientasi & Keberangkatan Pembekalan akhir dan\npemberangkatan\n9 Memulai Magang Teknis di Mulai bekerja di\nJepang perusahaan penempatan\nRincian Tiap Tahap\nTahap 1 — Registration (Pendaftaran)\nCalon peserta melakukan pendaftaran di LPK Matahari Bulan Jepang Indonesia. Pendaftaran\nmencakup pengisian data pribadi dan informasi yang dibutuhkan untuk memulai proses\nseleksi dan persiapan keberangkatan.",
@@ -1096,7 +1098,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1266,
-   "latency_ms": 2765.1238679973176,
+   "latency_ms": 5950.845028004551,
    "category": "procedural",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1104,7 +1106,7 @@
   {
    "id": "gt-022",
    "question": "Bagaimana cara mendaftar ke LPK Matahari Bulan Jepang Indonesia?",
-   "answer": "Anda dapat mendaftar secara online melalui WhatsApp kami atau datang langsung ke kantor kami untuk mengisi formulir pendaftaran dan mengikuti tahapan seleksi yang sudah kami tentukan. [Sumber: Frequently Asked Question; Faq Publik]",
+   "answer": "Anda dapat mendaftar ke LPK Matahari Bulan Jepang Indonesia secara online melalui WhatsApp kami atau datang langsung ke kantor kami untuk mengisi formulir pendaftaran dan mengikuti tahapan seleksi yang sudah kami tentukan. [Sumber: Frequently Asked Question; Faq Publik]",
    "contexts": [
     "Pertanyaan: Bagaimana cara mendaftar ke LPK Matahari Bulan Jepang Indonesia?\nJawaban: Anda bisa mendaftar secara online melalui wa kami atau datang langsung ke kantor kami untuk mengisi formulir pendaftaran dan mengikuti tahapan seleksi yang sudah kami tentukan.",
     "Pertanyaan: Apa itu LPK Matahari Bulan Jepang Indonesia?\nJawaban: LPK Matahari Bulan Jepang Indonesia adalah lembaga pelatihan yang memberikan kesempatan bagi para calon peserta untuk mengikuti program magang di Jepang. Kami membantu peserta dalam proses seleksi, pelatihan bahasa Jepang, dan mempersiapkan semua dokumen untuk keberangkatan.",
@@ -1150,7 +1152,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 606,
-   "latency_ms": 2176.4712399999553,
+   "latency_ms": 6831.754249004007,
    "category": "procedural",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1204,7 +1206,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1614,
-   "latency_ms": 2281.2625890001073,
+   "latency_ms": 6235.964753002918,
    "category": "procedural",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1212,7 +1214,7 @@
   {
    "id": "gt-024",
    "question": "Apa saja syarat usia dan pendidikan untuk mengikuti program magang?",
-   "answer": "Berdasarkan dokumen resmi, syarat usia untuk mengikuti program magang adalah 18 hingga 30 tahun, dan syarat pendidikannya adalah minimal SMA/SMK.\n\n[Sumber: Frequently Asked Question; Faq Publik]",
+   "answer": "Berdasarkan dokumen resmi, syarat usia untuk mengikuti program magang adalah 18 hingga 30 tahun, dan syarat pendidikan minimal adalah SMA/SMK.\n\n[Sumber: Frequently Asked Question; Faq Publik]",
    "contexts": [
     "Pertanyaan: Apa saja syarat untuk mengikuti program magang?\nJawaban: Warga Negara Indonesia; Usia 18-30 tahun; Pendidikan minimal SMA/SMK; Sehat jasmani dan rohani; Mampu berkomunikasi dalam bahasa Indonesia dan dasar bahasa Jepang; Tidak memiliki riwayat kriminal",
     "Pertanyaan: Siapa yang bisa mendaftar untuk program magang ini?\nJawaban: Program magang ini terbuka bagi warga negara Indonesia yang memiliki usia 18 hingga 30 tahun, berpendidikan minimal SMA/SMK, dan memiliki niat untuk belajar dan bekerja di Jepang.",
@@ -1257,7 +1259,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 610,
-   "latency_ms": 3114.0036750002764,
+   "latency_ms": 4907.747365999967,
    "category": "procedural",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1265,7 +1267,7 @@
   {
    "id": "gt-025",
    "question": "Dokumen administratif apa yang berkaitan dengan catatan kepolisian calon peserta?",
-   "answer": "Dokumen administratif yang berkaitan dengan catatan kepolisian calon peserta adalah **SKCK (Surat Keterangan Catatan Kepolisian)**, yang diperoleh dari kepolisian setempat.\n\n[Sumber: Persyaratan Dokumen]",
+   "answer": "Berdasarkan dokumen resmi, dokumen administratif yang berkaitan dengan catatan kepolisian calon peserta adalah **SKCK (Surat Keterangan Catatan Kepolisian)**, yang diperoleh dari kepolisian setempat.\n\n[Sumber: Persyaratan Dokumen]",
    "contexts": [
     "Persyaratan dan Dokumen Pendaftaran\nCalon Peserta\nA. Kriteria Calon Peserta\nProgram magang di LPK Matahari Bulan Jepang Indonesia terbuka bagi warga negara\nIndonesia yang memenuhi kriteria berikut:\n Warga Negara Indonesia (WNI).\n Usia 18 sampai 30 tahun.\n Pendidikan minimal SMA/SMK.\n Sehat jasmani dan rohani.\n Mampu berkomunikasi dalam bahasa Indonesia dan dasar bahasa Jepang.\n Tidak memiliki riwayat kriminal.\nB. Dokumen Administratif yang Perlu Disiapkan\nNo Dokumen Keterangan\n1 Kartu Tanda Penduduk Fotokopi, masih berlaku\n(KTP)\n2 Kartu Keluarga (KK) Fotokopi\n3 Akta Kelahiran Fotokopi\n4 Ijazah pendidikan terakhir Fotokopi dilegalisir\n(minimal SMA/SMK)\n5 Transkrip/nilai atau rapor Bila diperlukan\nterakhir\n6 SKCK (Surat Keterangan Dari kepolisian setempat\nCatatan Kepolisian)\n7 Pas foto ukuran 3x4 dan Latar belakang merah/biru,\n4x6 sesuai ketentuan\n8 Surat izin orang tua / Untuk peserta yang\nsuami-istri belum/telah menikah\n9 Surat keterangan sehat dari Menyusul pemeriksaan\ndokter kesehatan (MCU)\n10 Buku rekening bank Untuk keperluan\nadministrasi\n11 Paspor Bila sudah ada; dapat diurus\npada tahap aplikasi\nC. Tahapan Verifikasi Dokumen\n1. Peserta menyerahkan berkas pendaftaran kepada bagian administrasi.",
     "**Tabel 1-1**\n**Tabel 1-1**\n| No | Dokumen | Keterangan |\n| --- | --- | --- |\n| 1 | Kartu Tanda Penduduk (KTP) | Fotokopi, masih berlaku |\n| 2 | Kartu Keluarga (KK) | Fotokopi |\n| 3 | Akta Kelahiran | Fotokopi |\n| 4 | Ijazah pendidikan terakhir | Fotokopi dilegalisir (minimal SMA/SMK) |\n| 5 | Transkrip/nilai atau rapor terakhir | Bila diperlukan |\n| 6 | SKCK (Surat Keterangan Catatan Kepolisian) | Dari kepolisian setempat |\n| 7 | Pas foto ukuran 3x4 dan 4x6 | Latar belakang merah/biru, sesuai ketentuan |\n| 8 | Surat izin orang tua / suami-istri | Untuk peserta yang belum/telah menikah |\n| 9 | Surat keterangan sehat dari dokter | Menyusul pemeriksaan kesehatan (MCU) |\n| 10 | Buku rekening bank | Untuk keperluan administrasi |\n| 11 | Paspor | Bila sudah ada; dapat diurus pada tahap aplikasi |",
@@ -1310,7 +1312,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 807,
-   "latency_ms": 1911.3172149991442,
+   "latency_ms": 4915.1695469990955,
    "category": "catalog",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1364,7 +1366,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1649,
-   "latency_ms": 2993.6313620019064,
+   "latency_ms": 4806.726165006694,
    "category": "numeric",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1372,7 +1374,7 @@
   {
    "id": "gt-027",
    "question": "Berapa kisaran biaya sewa asrama pekerja/magang per bulan di Jepang?",
-   "answer": "Berdasarkan dokumen resmi, biaya sewa asrama pekerja/magang di Jepang berkisar mulai dari ¥10.000 hingga ¥30.000 per bulan. Banyak perusahaan menyediakan asrama dengan biaya terjangkau pada kisaran tersebut.\n\n[Sumber: Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui? / Informasi Biaya Hidup]",
+   "answer": "Berdasarkan dokumen resmi, biaya sewa asrama pekerja/magang di Jepang berkisar mulai dari ¥10.000 hingga ¥30.000 per bulan. Banyak perusahaan menyediakan asrama dengan biaya terjangkau pada kisaran tersebut.\n\n[Sumber: Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?; Informasi Biaya Hidup]",
    "contexts": [
     "Asrama Pekerja/Magang:\nBanyak perusahaan menyediakan asrama dengan biaya terjangkau, mulai dari ¥10,000 hingga ¥30,000 per bulan.",
     "Biaya Hidup di Jepang: Panduan bagi\nCalon Pekerja dan Pemagang\nGambaran Umum\nSaat merencanakan perjalanan atau bekerja di Jepang, memahami biaya hidup sangat\npenting. Jepang dikenal sebagai negara dengan standar hidup tinggi, namun dengan\nperencanaan yang baik pengeluaran dapat dikelola secara efisien. Berikut gambaran umum\nbiaya hidup di Jepang.\nRingkasan Biaya per Bulan\nKomponen Rincian Estimasi\nTempat tinggal (asrama) Asrama pekerja/magang ¥10.000 – ¥30.000\nTempat tinggal (apartemen) Sewa apartemen pribadi ¥40.000 – ¥100.000\nUtilitas Listrik, gas, air ¥10.000 – ¥20.000\nMakan (masak sendiri) Bahan makanan ¥20.000 – ¥30.000\nTransportasi Kereta/bus sekali jalan ¥200 – ¥400 per jalan\nAsuransi kesehatan National Health Insurance ¥2.000 – ¥5.000\nKebutuhan rumah tangga Sabun, sampo, dll. ¥5.000 – ¥10.000\nInternet dan ponsel Paket bulanan ¥3.000 – ¥6.000\n1. Tempat Tinggal\nAsrama Pekerja/Magang: banyak perusahaan menyediakan asrama dengan biaya\nterjangkau, mulai dari ¥10.000 hingga ¥30.000 per bulan.\nApartemen Pribadi: jika menyewa apartemen, biaya berkisar ¥40.000 hingga ¥100.000\nper bulan, tergantung lokasi dan fasilitas. Kota besar seperti Tokyo biasanya lebih mahal\ndibanding daerah pedesaan.\nBiaya Tambahan: perhitungkan utilitas seperti listrik, gas, dan air, rata-rata ¥10.000\nhingga ¥20.000 per bulan.\n2. Makan dan Minum\nMasak Sendiri: dengan memasak sendiri, pengeluaran lebih hemat. Rata-rata biaya bahan\nmakanan sekitar ¥20.000 hingga ¥30.000 per bulan.\nMakan di Luar: harga makanan di restoran murah seperti kedai ramen atau donburi\nberkisar ¥500 hingga ¥1.000 per porsi. Di restoran kelas menengah, biayanya bisa\nmencapai ¥2.000 ke atas.",
@@ -1408,7 +1410,7 @@
     }
    ],
    "sources": [
-    "Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui? / Informasi Biaya Hidup"
+    "Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?; Informasi Biaya Hidup"
    ],
    "retrieved_sources": [
     "Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?",
@@ -1417,7 +1419,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1214,
-   "latency_ms": 1973.515353998664,
+   "latency_ms": 4896.521799993934,
    "category": "numeric",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1425,7 +1427,7 @@
   {
    "id": "gt-028",
    "question": "Berapa kisaran biaya sewa apartemen pribadi per bulan di Jepang?",
-   "answer": "Berdasarkan dokumen resmi yang tersedia, kisaran biaya sewa apartemen pribadi per bulan di Jepang adalah ¥40.000 hingga ¥100.000, tergantung lokasi dan fasilitas. Kota besar seperti Tokyo biasanya lebih mahal dibandingkan daerah pedesaan.\n\n[Sumber: Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?; Informasi Biaya Hidup]",
+   "answer": "Berdasarkan dokumen resmi yang tersedia, kisaran biaya sewa apartemen pribadi di Jepang adalah ¥40.000 hingga ¥100.000 per bulan, tergantung lokasi dan fasilitas. Kota besar seperti Tokyo biasanya lebih mahal dibandingkan daerah pedesaan.\n\n[Sumber: Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?; Informasi Biaya Hidup]",
    "contexts": [
     "Apartemen Pribadi:\nJika menyewa apartemen, biaya bisa berkisar antara ¥40,000 hingga ¥100,000 per bulan, tergantung lokasi dan fasilitas. Kota besar seperti Tokyo biasanya lebih mahal dibandingkan daerah pedesaan.",
     "Biaya Hidup di Jepang: Panduan bagi\nCalon Pekerja dan Pemagang\nGambaran Umum\nSaat merencanakan perjalanan atau bekerja di Jepang, memahami biaya hidup sangat\npenting. Jepang dikenal sebagai negara dengan standar hidup tinggi, namun dengan\nperencanaan yang baik pengeluaran dapat dikelola secara efisien. Berikut gambaran umum\nbiaya hidup di Jepang.\nRingkasan Biaya per Bulan\nKomponen Rincian Estimasi\nTempat tinggal (asrama) Asrama pekerja/magang ¥10.000 – ¥30.000\nTempat tinggal (apartemen) Sewa apartemen pribadi ¥40.000 – ¥100.000\nUtilitas Listrik, gas, air ¥10.000 – ¥20.000\nMakan (masak sendiri) Bahan makanan ¥20.000 – ¥30.000\nTransportasi Kereta/bus sekali jalan ¥200 – ¥400 per jalan\nAsuransi kesehatan National Health Insurance ¥2.000 – ¥5.000\nKebutuhan rumah tangga Sabun, sampo, dll. ¥5.000 – ¥10.000\nInternet dan ponsel Paket bulanan ¥3.000 – ¥6.000\n1. Tempat Tinggal\nAsrama Pekerja/Magang: banyak perusahaan menyediakan asrama dengan biaya\nterjangkau, mulai dari ¥10.000 hingga ¥30.000 per bulan.\nApartemen Pribadi: jika menyewa apartemen, biaya berkisar ¥40.000 hingga ¥100.000\nper bulan, tergantung lokasi dan fasilitas. Kota besar seperti Tokyo biasanya lebih mahal\ndibanding daerah pedesaan.\nBiaya Tambahan: perhitungkan utilitas seperti listrik, gas, dan air, rata-rata ¥10.000\nhingga ¥20.000 per bulan.\n2. Makan dan Minum\nMasak Sendiri: dengan memasak sendiri, pengeluaran lebih hemat. Rata-rata biaya bahan\nmakanan sekitar ¥20.000 hingga ¥30.000 per bulan.\nMakan di Luar: harga makanan di restoran murah seperti kedai ramen atau donburi\nberkisar ¥500 hingga ¥1.000 per porsi. Di restoran kelas menengah, biayanya bisa\nmencapai ¥2.000 ke atas.",
@@ -1469,7 +1471,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1100,
-   "latency_ms": 2089.3144620022213,
+   "latency_ms": 5534.5980700003565,
    "category": "numeric",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1521,7 +1523,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 800,
-   "latency_ms": 1851.185062998411,
+   "latency_ms": 4914.915474997542,
    "category": "numeric",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1573,7 +1575,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 584,
-   "latency_ms": 2620.30203500035,
+   "latency_ms": 4792.031331999169,
    "category": "numeric",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1581,7 +1583,7 @@
   {
    "id": "gt-031",
    "question": "Berapa biaya asuransi kesehatan nasional untuk pekerja baru di Jepang?",
-   "answer": "Berdasarkan dokumen resmi, biaya asuransi kesehatan nasional (National Health Insurance) tergantung pada penghasilan, tetapi rata-rata berkisar ¥2.000 hingga ¥5.000 per bulan untuk pekerja baru. Dengan asuransi ini, peserta hanya perlu membayar 30% dari total biaya medis saat berobat.\n\n[Sumber: Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui? / Informasi Biaya Hidup]",
+   "answer": "Berdasarkan dokumen resmi yang tersedia, biaya asuransi kesehatan nasional (National Health Insurance) tergantung pada penghasilan, tetapi rata-rata berkisar ¥2.000 hingga ¥5.000 per bulan untuk pekerja baru. Dengan asuransi ini, peserta hanya perlu membayar 30% dari total biaya medis saat berobat.\n\n[Sumber: Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?; Informasi Biaya Hidup]",
    "contexts": [
     "Jepang mewajibkan semua penduduk untuk memiliki asuransi kesehatan nasional (National Health Insurance).",
     "Biaya asuransi ini tergantung penghasilan, tetapi rata-rata berkisar ¥2,000 hingga ¥5,000 per bulan untuk pekerja baru. Dengan asuransi ini, Anda hanya perlu membayar 30% dari total biaya medis saat berobat.",
@@ -1617,7 +1619,7 @@
     }
    ],
    "sources": [
-    "Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui? / Informasi Biaya Hidup"
+    "Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?; Informasi Biaya Hidup"
    ],
    "retrieved_sources": [
     "Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?",
@@ -1626,7 +1628,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 894,
-   "latency_ms": 4817.643471000338,
+   "latency_ms": 9223.311002002447,
    "category": "numeric",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1634,7 +1636,7 @@
   {
    "id": "gt-032",
    "question": "Berapa harga sepeda bekas untuk menghemat biaya transportasi?",
-   "answer": "Berdasarkan dokumen resmi, sepeda bekas dapat dibeli dengan harga ¥5.000 hingga ¥10.000. Banyak pekerja dan mahasiswa memilih sepeda untuk menghemat biaya transportasi.\n\n[Sumber: Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?]",
+   "answer": "Berdasarkan dokumen resmi, sepeda bekas dapat dibeli dengan harga ¥5.000 hingga ¥10.000. Banyak pekerja dan mahasiswa memilih sepeda untuk menghemat biaya transportasi. [Sumber: Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?]",
    "contexts": [
     "Sepeda:\nBanyak pekerja dan mahasiswa memilih sepeda untuk menghemat biaya transportasi. Sepeda bekas dapat dibeli dengan harga ¥5,000 hingga ¥10,000.",
     "Tips Hemat: banyak supermarket menjual makanan dengan diskon besar pada malam hari.\n3. Transportasi\nKereta dan Bus: biaya rata-rata sekali jalan berkisar ¥200 hingga ¥400. Jika sering\nbepergian, pertimbangkan kartu bulanan (commuter pass) mulai dari ¥5.000 tergantung\nrute.\nSepeda: banyak pekerja dan mahasiswa memilih sepeda. Sepeda bekas dapat dibeli dengan\nharga ¥5.000 hingga ¥10.000.\n4. Kesehatan dan Asuransi\nJepang mewajibkan semua penduduk memiliki asuransi kesehatan nasional (National\nHealth Insurance). Biaya asuransi tergantung penghasilan, rata-rata berkisar ¥2.000 hingga\n¥5.000 per bulan untuk pekerja baru. Dengan asuransi ini, peserta hanya membayar 30%\ndari total biaya medis saat berobat.\n5. Hiburan dan Kebutuhan Lainnya\nHiburan: tiket bioskop sekitar ¥1.800, sedangkan karaoke selama 1 jam berkisar ¥500\nhingga ¥1.500.\nBelanja Kebutuhan Sehari-hari: sabun, sampo, dan kebutuhan rumah tangga lain rata-\nrata ¥5.000 hingga ¥10.000 per bulan.\nInternet dan Ponsel: paket bulanan sekitar ¥3.000 hingga ¥6.000, tergantung provider\ndan layanan.\nTips Hemat Biaya Hidup di Jepang\n Gunakan diskon dan promosi: cari supermarket atau toko dengan diskon harian.\n Pilih asrama atau share house: berbagi tempat tinggal mengurangi biaya sewa.\n Manfaatkan transportasi umum: gunakan kartu transportasi seperti Suica atau\nPasmo.\n Bekerja paruh waktu: banyak pekerja asing memanfaatkan peluang kerja paruh waktu\n(arubaito) untuk menambah penghasilan.\nKesimpulan\nBiaya hidup di Jepang bervariasi tergantung gaya hidup, lokasi, dan kebutuhan. Dengan\npengelolaan yang baik, peserta dapat menjalani kehidupan yang nyaman sekaligus hemat di\nJepang.",
@@ -1678,7 +1680,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 545,
-   "latency_ms": 2662.7983700018376,
+   "latency_ms": 7471.213474003889,
    "category": "numeric",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1686,7 +1688,7 @@
   {
    "id": "gt-033",
    "question": "Berapa biaya transportasi kereta atau bus sekali jalan di Jepang?",
-   "answer": "Berdasarkan dokumen resmi yang tersedia, biaya rata-rata naik kereta atau bus sekali jalan di Jepang berkisar ¥200 hingga ¥400. Jika Anda sering bepergian, disarankan mempertimbangkan pembelian kartu bulanan (commuter pass) yang harganya mulai dari ¥5.000 tergantung rute.\n\n[Sumber: Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?; Informasi Biaya Hidup]",
+   "answer": "Berdasarkan dokumen resmi yang tersedia, biaya rata-rata naik kereta atau bus sekali jalan di Jepang berkisar ¥200 hingga ¥400. Jika Anda sering bepergian, dapat mempertimbangkan membeli kartu bulanan (commuter pass) yang harganya mulai dari ¥5.000 tergantung rute.\n\n[Sumber: Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?; Informasi Biaya Hidup]",
    "contexts": [
     "Kereta dan Bus:\nJepang memiliki transportasi umum yang efisien. Biaya rata-rata naik kereta atau bus sekali jalan berkisar ¥200 hingga ¥400. Jika Anda sering bepergian, pertimbangkan membeli kartu bulanan (commuter pass), yang harganya mulai dari ¥5,000 tergantung rute.",
     "Tips Hemat: banyak supermarket menjual makanan dengan diskon besar pada malam hari.\n3. Transportasi\nKereta dan Bus: biaya rata-rata sekali jalan berkisar ¥200 hingga ¥400. Jika sering\nbepergian, pertimbangkan kartu bulanan (commuter pass) mulai dari ¥5.000 tergantung\nrute.\nSepeda: banyak pekerja dan mahasiswa memilih sepeda. Sepeda bekas dapat dibeli dengan\nharga ¥5.000 hingga ¥10.000.\n4. Kesehatan dan Asuransi\nJepang mewajibkan semua penduduk memiliki asuransi kesehatan nasional (National\nHealth Insurance). Biaya asuransi tergantung penghasilan, rata-rata berkisar ¥2.000 hingga\n¥5.000 per bulan untuk pekerja baru. Dengan asuransi ini, peserta hanya membayar 30%\ndari total biaya medis saat berobat.\n5. Hiburan dan Kebutuhan Lainnya\nHiburan: tiket bioskop sekitar ¥1.800, sedangkan karaoke selama 1 jam berkisar ¥500\nhingga ¥1.500.\nBelanja Kebutuhan Sehari-hari: sabun, sampo, dan kebutuhan rumah tangga lain rata-\nrata ¥5.000 hingga ¥10.000 per bulan.\nInternet dan Ponsel: paket bulanan sekitar ¥3.000 hingga ¥6.000, tergantung provider\ndan layanan.\nTips Hemat Biaya Hidup di Jepang\n Gunakan diskon dan promosi: cari supermarket atau toko dengan diskon harian.\n Pilih asrama atau share house: berbagi tempat tinggal mengurangi biaya sewa.\n Manfaatkan transportasi umum: gunakan kartu transportasi seperti Suica atau\nPasmo.\n Bekerja paruh waktu: banyak pekerja asing memanfaatkan peluang kerja paruh waktu\n(arubaito) untuk menambah penghasilan.\nKesimpulan\nBiaya hidup di Jepang bervariasi tergantung gaya hidup, lokasi, dan kebutuhan. Dengan\npengelolaan yang baik, peserta dapat menjalani kehidupan yang nyaman sekaligus hemat di\nJepang.",
@@ -1730,7 +1732,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1163,
-   "latency_ms": 2375.6348220013024,
+   "latency_ms": 5419.959519000258,
    "category": "numeric",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1738,7 +1740,7 @@
   {
    "id": "gt-034",
    "question": "Berapa bobot penilaian untuk komponen Bahasa Jepang (kosakata, bunpō, membaca)?",
-   "answer": "Berdasarkan konteks dokumen resmi yang tersedia, bobot penilaian untuk komponen Bahasa Jepang adalah sebagai berikut:\n\n- Pada ujian JLPT level N1, N2, dan N3, seksi **Pengetahuan Bahasa (Kosakata/Tata Bahasa)** memiliki rentang skor **0–60**, dan seksi **Membaca (Reading)** juga memiliki rentang skor **0–60**.\n- Pada ujian JLPT level N4 dan N5, seksi **Pengetahuan Bahasa (Kosakata/Tata Bahasa) + Membaca** digabung menjadi satu seksi dengan rentang skor **0–120**.\n\n[Sumber: Panduan Sertifikasi Jlpt]",
+   "answer": "Berdasarkan konteks dokumen resmi, bobot penilaian untuk komponen Bahasa Jepang adalah sebagai berikut:\n\n- Pada ujian JLPT level N1, N2, dan N3, seksi **Pengetahuan Bahasa (Kosakata/Tata Bahasa)** memiliki rentang skor **0–60**, dan seksi **Membaca (Reading)** memiliki rentang skor **0–60**.\n- Pada ujian JLPT level N4 dan N5, seksi **Pengetahuan Bahasa (Kosakata/Tata Bahasa) + Membaca** digabung dengan rentang skor **0–120**.\n\n[Sumber: Panduan Sertifikasi Jlpt]",
    "contexts": [
     "**Tabel 2-2**\n**Tabel 2-2**\n| Level | Seksi penilaian | Rentang skor |\n| --- | --- | --- |\n| N1, N2, N3 | Pengetahuan Bahasa (Kosakata/Tata Bahasa) | 0–60 |\n|  | Membaca (Reading) | 0–60 |\n|  | Mendengar (Listening) | 0–60 |\n|  | Total | 0–180 |\n| N4, N5 | Pengetahuan Bahasa (Kosakata/Tata Bahasa) + Membaca | 0–120 |\n|  | Mendengar (Listening) | 0–60 |\n|  | Total | 0–180 |",
     "mampu mengikuti\npercakapan sehari-\nhari dan bacaan\nsederhana.\nN3 ~3.750 kata ~650 kanji Memahami bahasa\nJepang yang dipakai\ndalam situasi\nsehari-hari sampai\ntingkat menengah.\nN2 ~6.000 kata ~1.000 kanji Memahami bahasa\nJepang pada situasi\nluas, termasuk surat\nkabar dan majalah.\nN1 ~10.000 kata ~2.000 kanji Memahami bahasa\nJepang pada tingkat\nmahir dan abstrak.\nUntuk keperluan LPK, fokus utama ada pada N5 → N4 karena ini yang paling banyak\ndiminta perusahaan penerima.\n4. Seksi Ujian dan Rentang Skor\nPada lembar hasil, nilai dibagi per seksi penilaian (scoring section). N1–N3 punya tiga seksi,\nN4–N5 punya dua seksi.\nLevel Seksi penilaian Rentang skor\nN1, N2, N3 Pengetahuan Bahasa 0–60\n(Kosakata/Tata Bahasa)\nMembaca (Reading) 0–60\nMendengar (Listening) 0–60\nTotal 0–180\nN4, N5 Pengetahuan Bahasa 0–120\n(Kosakata/Tata Bahasa) +\nMembaca\nMendengar (Listening) 0–60\nTotal 0–180\nAmbang batas kelulusan (pass mark)\nLevel Nilai total minimum Nilai minimum per seksi\nN1 100 19 per seksi\nN2 90 19 per seksi\nN3 95 19 per seksi\nN4 90 (dari Pengetahuan 38 / 19\nBahasa+Membaca min. 38;\nMendengar min. 19)\nN5 80 (dari Pengetahuan 38 / 19",
@@ -1782,7 +1784,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1199,
-   "latency_ms": 3121.6051039991726,
+   "latency_ms": 5808.823108003708,
    "category": "numeric",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -1834,7 +1836,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 467,
-   "latency_ms": 1871.124271001463,
+   "latency_ms": 6222.68344299664,
    "category": "comparison",
    "source_type": "web",
    "is_out_of_scope": false
@@ -1842,7 +1844,7 @@
   {
    "id": "gt-036",
    "question": "Bagaimana perbedaan status peserta pada program magang teknis (Ginou Jisshu) dibanding Tokutei Ginou (SSW)?",
-   "answer": "Berdasarkan dokumen resmi yang tersedia, perbedaan status peserta pada program magang teknis (Ginou Jisshu) dibanding Tokutei Ginou (SSW) adalah sebagai berikut:\n\n- **Ginou Jisshu (Magang Teknis):** Peserta berangkat sebagai **pemagang**, bukan pekerja penuh. Status hukumnya adalah **izin tinggal sebagai trainee**, dengan **hak kerja terbatas** dan masih dalam pengawasan lembaga pengirim (SO) serta lembaga penerima. Peserta datang sebagai peserta pelatihan, meskipun tetap belajar langsung di lingkungan kerja nyata.\n\n- **Tokutei Ginou (SSW):** Peserta berangkat sebagai **tenaga kerja profesional** dengan status **izin tinggal kerja**, dan **diakui sebagai pekerja**. Pemegang visa Tokutei Ginou memperoleh hak kerja sesuai ketentuan ketenagakerjaan Jepang, dengan status tinggal yang lebih kuat.\n\n[Sumber: Perbandingan Magang Ssw]",
+   "answer": "Berdasarkan dokumen resmi yang tersedia, perbedaan status peserta pada program magang teknis (Ginou Jisshu) dibanding Tokutei Ginou (SSW) adalah sebagai berikut:\n\n- **Ginou Jisshu (Magang Teknis):** Peserta berangkat sebagai **pemagang**, bukan pekerja penuh. Status hukumnya adalah **izin tinggal sebagai trainee** dengan **hak kerja terbatas**, serta berada dalam pengawasan OTIT (Organization for Technical Intern Training), SO, dan lembaga penerima.\n\n- **Tokutei Ginou (SSW):** Peserta berangkat sebagai **tenaga kerja profesional** dengan **status izin tinggal kerja** dan **diakui sebagai pekerja**. Peserta memiliki gaji, jam kerja, dan hak yang **setara pekerja Jepang lokal**, termasuk asuransi dan tunjangan, serta berada di bawah pengawasan Immigration Services Agency.\n\n[Sumber: Perbandingan Magang Ssw]",
    "contexts": [
     "Perbandingan Program Magang Teknis\n(Ginou Jisshu) vs Tokutei Ginou (SSW)\n1. Ringkasan\nDua jalur legal paling populer bagi pekerja migran Indonesia ke Jepang adalah:\n1. Ginou Jisshu (技能実習) — Program Pemagangan Teknis (Technical Intern Training\nProgram). Peserta berangkat sebagai pemagang, bukan pekerja penuh. Tujuan program\nadalah transfer keterampilan dari Jepang ke negara berkembang.\n2. Tokutei Ginou (特定技能) — Specified Skilled Worker (SSW). Peserta berangkat\nsebagai tenaga kerja profesional dengan status izin tinggal kerja.\nKeduanya sama-sama memungkinkan orang asing bekerja di Jepang, tetapi berbeda pada\nstatus hukum, durasi, syarat bahasa, hak pekerja, dan peluang jangka panjang.\n2. Tabel Perbandingan\nAspek Magang Teknis (Ginou Tokutei Ginou (SSW)\nJisshu)\nDefinisi/tujuan Transfer keterampilan; Bekerja sebagai tenaga\npeserta = pemagang terampil; peserta = pekerja\nStatus hukum Izin tinggal sebagai trainee; Izin tinggal kerja; diakui\nhak kerja terbatas sebagai pekerja\nPengawasan Diawasi OTIT (Organization Diawasi Immigration\nfor Technical Intern Services Agency; berada di\nTraining), SO, dan lembaga bawah hukum\npenerima ketenagakerjaan Jepang\nDurasi Umumnya 1–5 tahun SSW Tipe 1: maks. 5 tahun\n(bertahap, ada evaluasi) (dapat diperpanjang per\ntahun); SSW Tipe 2: tanpa\nbatas waktu\nBidang kerja Bidang teknis: pertanian, 14 bidang yang ditetapkan\nperikanan, konstruksi, pemerintah\nmanufaktur, dll. (kaigo/perawatan lansia,\nperhotelan, industri\nmakanan, otomotif, dll.)\nSyarat bahasa Umumnya tidak wajib Wajib lulus JLPT N4 atau\nkemampuan bahasa Jepang JFT-Basic A2\ntinggi saat awal\nUjian keterampilan Pelatihan di lapangan; Wajib lulus ujian\nevaluasi teori & praktik per keterampilan khusus sesuai\njenjang bidang\nGaji & hak Sebagai pemagang; hak Gaji, jam kerja, dan hak",
     "Peserta dan LPK disarankan memantau jadwal dan ketentuan resminya dari sumber\npemerintah Jepang karena dapat memengaruhi alur keberangkatan.\n7. Pertanyaan Umum (FAQ)\nMana yang lebih menguntungkan?\nTokutei Ginou umumnya memberi status, hak, dan peluang jangka panjang lebih baik, tetapi\nmensyaratkan kemampuan bahasa Jepang (JLPT N4/JFT-Basic) dan ujian keterampilan.\nApakah peserta magang bisa langsung jadi SSW?\nBisa, jika memenuhi syarat dan melanjutkan ke bidang yang sesuai. Peserta yang\nmenyelesaikan magang teknis (ii) dapat dibebaskan dari ujian bahasa.\nApakah SSW bisa membawa keluarga?\nBisa, khususnya pada Tokutei Ginou Tipe 2 (SSW Type 2).\nApakah program magang butuh bahasa Jepang?\nSaat awal keberangkatan umumnya tidak diwajibkan setinggi SSW, karena fokus pelatihan\nada di lapangan.\nSumber (referensi publik)\n Arka Learn — Tokutei Ginou vs Gino Jisshuu: Mana yang Lebih Cocok untuk Pekerja\nMigran Indonesia?: https://www.arkalearn.com/en/blog/perbedaan-program-tokutei-\nginou-dan-gino-jisshuu\n Cetta Japanese — Magang atau Tokutei Ginou? Cek Perbedaannya Jika Ingin Kerja di\nJepang: https://cettajapanese.cetta.id/blog/blog/tokutei-ginou-2026/\n Japan Foundation / JEES — JLPT: https://www.jlpt.jp/e/guideline/results.html",
@@ -1886,7 +1888,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1253,
-   "latency_ms": 3987.8195829987817,
+   "latency_ms": 6064.536807003606,
    "category": "comparison",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1894,7 +1896,7 @@
   {
    "id": "gt-037",
    "question": "Mana yang lebih lama tinggalnya, SSW Tipe 1 atau SSW Tipe 2?",
-   "answer": "Berdasarkan dokumen yang tersedia, SSW Tipe 2 memungkinkan tinggal lebih lama dibandingkan SSW Tipe 1. SSW Tipe 1 memiliki durasi maksimal 5 tahun (dapat diperpanjang per tahun), sedangkan SSW Tipe 2 memungkinkan izin tinggal tanpa batas waktu dan dapat membawa keluarga.\n\n[Sumber: Perbandingan Magang Ssw]",
+   "answer": "Berdasarkan dokumen resmi yang tersedia, SSW Tipe 2 memungkinkan masa tinggal yang lebih lama dibandingkan SSW Tipe 1.\n\n- **SSW Tipe 1**: maksimal 5 tahun (dapat diperpanjang per tahun).\n- **SSW Tipe 2**: memungkinkan izin tinggal tanpa batas waktu dan dapat membawa keluarga.\n\nDengan demikian, SSW Tipe 2 memiliki durasi tinggal yang lebih lama karena tidak dibatasi waktu, sedangkan SSW Tipe 1 dibatasi maksimal 5 tahun.\n\n[Sumber: Perbandingan Magang Ssw]",
    "contexts": [
     "**Tabel 2-1**\n**Tabel 2-1**\n|  | terbatas dan dalam pengawasan | setara pekerja Jepang lokal, termasuk asuransi dan tunjangan |\n| --- | --- | --- |\n| Keluarga | Tidak dapat membawa keluarga | SSW Tipe 2 memungkinkan membawa keluarga |\n| Setelah program | Umumnya kembali ke Indonesia; dalam kasus tertentu dapat melanjutkan ke Tokutei Ginou | Peluang tinggal jangka panjang; Tipe 2 dapat membawa keluarga |\n| Konversi antar-program | Dapat melanjutkan ke Tokutei Ginou (bila memenuhi syarat) | Peserta yang menyelesaikan magang teknis (ii) dapat dibebaskan ujian bahasa bila melanjutkan ke bidang sesuai |",
     "Apa itu SSW?",
@@ -1938,7 +1940,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1072,
-   "latency_ms": 2496.5983040019637,
+   "latency_ms": 8390.67239400174,
    "category": "comparison",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1946,7 +1948,7 @@
   {
    "id": "gt-038",
    "question": "Apa perbedaan syarat bahasa antara program magang dan Tokutei Ginou?",
-   "answer": "Berdasarkan konteks dokumen yang tersedia, perbedaan syarat bahasa antara program magang dan Tokutei Ginou adalah sebagai berikut:\n\n- **Program magang (Ginou Jisshu):** Umumnya tidak menuntut kemampuan bahasa Jepang yang tinggi saat awal keberangkatan, karena fokus pelatihan berada di lapangan. Saat awal keberangkatan pun umumnya tidak diwajibkan setinggi SSW.\n- **Tokutei Ginou (SSW):** Calon pekerja wajib lulus ujian bahasa Jepang (JLPT N4 atau JFT-Basic A2) serta ujian keterampilan khusus sesuai bidang yang dilamar. Sesuai ketentuan Ministry of Foreign Affairs of Japan (MOFA), syarat bahasa Tokutei Ginou dapat dipenuhi dengan lulus JFT-Basic atau memiliki sertifikat JLPT N4 atau lebih tinggi.\n\nNamun, peserta yang telah menyelesaikan Technical Intern Training (ii) secara memuaskan dan melanjutkan ke Tokutei Ginou pada bidang yang sesuai tidak diwajibkan mengikuti ujian bahasa lagi.\n\n[Sumber: Perbandingan Magang Ssw]",
+   "answer": "Berdasarkan dokumen resmi yang tersedia, perbedaan syarat bahasa antara program magang dan Tokutei Ginou adalah sebagai berikut:\n\n- **Program magang:** Umumnya tidak menuntut kemampuan bahasa Jepang yang tinggi saat awal keberangkatan, karena fokus pelatihan berada di lapangan. Saat awal keberangkatan pun umumnya tidak diwajibkan setinggi SSW.\n- **Tokutei Ginou:** Calon pekerja wajib lulus ujian bahasa Jepang (JLPT N4 atau JFT-Basic A2) serta ujian keterampilan khusus sesuai bidang yang dilamar. Sesuai ketentuan Ministry of Foreign Affairs of Japan (MOFA), syarat bahasa Tokutei Ginou dapat dipenuhi dengan lulus JFT-Basic atau memiliki sertifikat JLPT N4 atau lebih tinggi.\n\nSelain itu, peserta yang telah menyelesaikan Technical Intern Training (ii) secara memuaskan dan melanjutkan ke Tokutei Ginou pada bidang yang sesuai tidak diwajibkan mengikuti ujian bahasa lagi.\n\n[Sumber: Perbandingan Magang Ssw; Perbedaan Program Magang dan Tokutei Ginou]",
    "contexts": [
     "Magang dan Tokutei Ginou (技能実習生) adalah dua jenis program yang sering digunakan oleh pekerja asing di Jepang, tetapi ada beberapa perbedaan penting antara keduanya:",
     "Perbedaan Program Magang dan Tokutei Ginou",
@@ -1982,7 +1984,7 @@
     }
    ],
    "sources": [
-    "Perbandingan Magang Ssw"
+    "Perbandingan Magang Ssw; Perbedaan Program Magang dan Tokutei Ginou"
    ],
    "retrieved_sources": [
     "Perbedaan Program Magang dan Tokutei Ginou",
@@ -1990,7 +1992,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 892,
-   "latency_ms": 3163.1508659993415,
+   "latency_ms": 6562.301195001055,
    "category": "comparison",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -1998,7 +2000,7 @@
   {
    "id": "gt-039",
    "question": "Apakah peserta magang bisa beralih ke Tokutei Ginou?",
-   "answer": "Bisa. Peserta magang dapat beralih ke Tokutei Ginou jika memenuhi syarat dan melanjutkan ke bidang yang sesuai. Peserta yang menyelesaikan magang teknis (ii) dapat dibebaskan dari ujian bahasa. Alur konversinya meliputi: menyelesaikan program magang teknis (idealnya sampai tahap ii/tahap 2) dengan evaluasi baik, memilih bidang Tokutei Ginou yang sesuai dengan bidang magangnya, dibebaskan dari ujian bahasa karena bidangnya sesuai, mengikuti ujian keterampilan khusus bidang bila diperlukan, lalu status izin tinggal diubah menjadi Tokutei Ginou.\n\n[Sumber: Perbandingan Magang Ssw]",
+   "answer": "Bisa. Peserta magang dapat beralih ke Tokutei Ginou jika memenuhi syarat dan melanjutkan ke bidang yang sesuai. Peserta yang menyelesaikan magang teknis (ii) dapat dibebaskan dari ujian bahasa.\n\n[Sumber: Perbandingan Magang Ssw]",
    "contexts": [
     "Magang dan Tokutei Ginou (技能実習生) adalah dua jenis program yang sering digunakan oleh pekerja asing di Jepang, tetapi ada beberapa perbedaan penting antara keduanya:",
     "ditetapkan pemerintah Jepang, termasuk perawatan lansia (kaigo), perhotelan, industri\nmakanan, dan otomotif.\n3.5 Persyaratan dan Ujian Bahasa\nProgram magang umumnya tidak menuntut kemampuan bahasa Jepang tinggi saat awal\nkeberangkatan karena fokus pada pelatihan lapangan. Sebaliknya, calon pekerja Tokutei\nGinou wajib lulus ujian bahasa Jepang (JLPT N4 atau JFT-Basic A2) dan ujian keterampilan\nkhusus sesuai bidang yang dilamar.\nSesuai ketentuan Ministry of Foreign Affairs of Japan (MOFA), syarat bahasa Tokutei Ginou\ndapat dipenuhi dengan lulus JFT-Basic atau memiliki sertifikat JLPT N4 atau lebih tinggi.\nPeserta yang telah menyelesaikan Technical Intern Training (ii) secara memuaskan dan\nmelanjutkan ke Tokutei Ginou pada bidang sesuai tidak diwajibkan mengikuti ujian\nbahasa lagi.\n3.6 Peluang Setelah Program\nPeserta Ginou Jisshu umumnya harus kembali ke negara asal setelah program berakhir,\nmeski dalam beberapa kasus dapat melanjutkan ke Tokutei Ginou. Pekerja Tokutei Ginou,\nterutama pada Tipe 2, memiliki peluang tinggal jangka panjang di Jepang dan dapat\nmengajukan izin membawa keluarga.\n4. Jenjang Pelatihan Program Magang (Ginou Jisshu)\nMenurut OTIT, program magang dibagi menjadi tiga tahapan utama, dengan evaluasi teori\ndan praktik di setiap jenjang:\n3. Tahap 1 (tahun pertama): pelatihan dasar dan pembiasaan lingkungan kerja.\n4. Tahap 2: penerapan keterampilan dengan pengawasan.\n5. Tahap 3: keterampilan tingkat lebih tinggi dan tanggung jawab lebih besar.\n5. Alur Konversi Magang → Tokutei Ginou\n6. Peserta menyelesaikan program magang teknis (idealnya sampai tahap ii/tahap 2)\ndengan evaluasi baik.\n7. Peserta memilih bidang Tokutei Ginou yang sesuai dengan bidang magangnya.\n8. Karena bidang sesuai, peserta dapat dibebaskan dari ujian bahasa.\n9. Peserta mengikuti ujian keterampilan khusus bidang bila diperlukan.\n10. Status izin tinggal diubah menjadi Tokutei Ginou.\n6. Catatan Perkembangan Regulasi\nProgram magang teknis sedang mengalami perubahan skema di Jepang. Berdasarkan\nkebijakan terbaru, program Technical Intern Training (技能実習) akan digantikan oleh\nskema baru \"Ikusei Shuro\" (育成就労), yang memberi status lebih kuat kepada peserta.",
@@ -2043,7 +2045,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 916,
-   "latency_ms": 3963.290881998546,
+   "latency_ms": 5618.909413002257,
    "category": "comparison",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -2095,7 +2097,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1702,
-   "latency_ms": 2541.339923001942,
+   "latency_ms": 5729.114478999691,
    "category": "comparison",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -2103,7 +2105,7 @@
   {
    "id": "gt-041",
    "question": "Bidang pekerjaan apa saja yang tersedia pada program SSW menurut LPK MBJ Indonesia?",
-   "answer": "Berdasarkan konteks dokumen yang tersedia, disebutkan bahwa program SSW (Specified Skilled Worker / Tokutei Ginou) menawarkan beragam bidang pekerjaan yang dapat dipilih sesuai keterampilan dan minat peserta, serta beberapa bidang industri yang bisa dipilih untuk program SSW. Namun, rincian nama bidang pekerjaan tersebut tidak tercantum secara eksplisit pada konteks yang diberikan.\n\nMaaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp.\n\n[Sumber: Prospek Karir; Informasi Sertifikasi SSW]",
+   "answer": "Maaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp. [Sumber: Informasi Sertifikasi SSW]",
    "contexts": [
     "### Sumber & Acuan\nHalaman publik website LPK MBJ Indonesia — Prospek Karir (Specified Skilled Worker / SSW).",
     "Beberapa bidang industri yang bisa dipilih untuk program SSW, di antaranya:",
@@ -2146,7 +2148,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 208,
-   "latency_ms": 3501.215009000589,
+   "latency_ms": 5129.992852002033,
    "category": "catalog",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2199,7 +2201,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 255,
-   "latency_ms": 1980.5352129988023,
+   "latency_ms": 4794.757367999409,
    "category": "catalog",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2253,7 +2255,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 331,
-   "latency_ms": 1947.8614299987385,
+   "latency_ms": 5110.91202100215,
    "category": "catalog",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2305,7 +2307,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 228,
-   "latency_ms": 1886.7160879999574,
+   "latency_ms": 4698.570548003772,
    "category": "catalog",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2357,7 +2359,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 747,
-   "latency_ms": 1884.8897749994649,
+   "latency_ms": 6853.8308950010105,
    "category": "catalog",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2411,7 +2413,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 1089,
-   "latency_ms": 2844.4432679971214,
+   "latency_ms": 6612.350752002385,
    "category": "catalog",
    "source_type": "pdf",
    "is_out_of_scope": false
@@ -2419,7 +2421,7 @@
   {
    "id": "gt-047",
    "question": "Apa saja yang menjadi bagian prinsip 5S dalam budaya kerja Jepang?",
-   "answer": "Berdasarkan konteks dokumen yang tersedia, prinsip 5S disebutkan sebagai bagian dari materi pembekalan budaya dan etos kerja Jepang, serta dilatih melalui penugasan di asrama untuk melatih 5S dan kerja tim. Namun, rincian komponen atau penjelasan bagian-bagian dari prinsip 5S itu sendiri tidak diuraikan secara eksplisit dalam konteks yang diberikan.\n\nMaaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp. [Sumber: Ikuti Kelas, Bayar Setelah Kerja di Jepang!; Silabus Budaya Kerja]",
+   "answer": "Berdasarkan konteks dokumen yang tersedia, prinsip 5S disebutkan sebagai bagian dari materi budaya dan etos kerja Jepang serta bahan ajar \"Sikap Kerja 5S/5R\". Namun, rincian komponen atau penjelasan masing-masing prinsip 5S tidak diuraikan secara eksplisit dalam konteks tersebut.\n\nMaaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp. [Sumber: Silabus Budaya Kerja]",
    "contexts": [
     "Pembekalan Budaya dan Etos Kerja Jepang",
     "### Sumber (referensi publik)\nKemnaker RI — E-Training Modul 16 \"Menerapkan Etika Dunia Kerja di Jepang\" (Etika berpakaian, kartu nama, Hou-Ren-Sou, 5S, manajemen waktu, persalaman): https://e-training.kemnaker.go.id/belajarmandiri/modul/444/3240\n\nHandayani, U. et al. (2026) — Analisis Pemahaman Budaya Kerja bagi Calon Tenaga Kerja Migran Ke Jepang di LPK Wisma Berkah Sejahtera, Jurnal Kiryoku 10(1):107–121: https://ejournal.undip.ac.id/index.php/kiryoku/article/download/78526/29986\n\nLPK EIJI Global Indonesia — Silabus Basic Japanese: http://www.lpkegi.id/program-pelatihan/basic-japanese\n\nFujicon AI — Budaya & Etos Kerja Jepang (Hou-Ren-Sou, 5S, Kaizen, Keigo): https://fujicon.id/slides/budaya-etos-kerja-jepang-15\n\nPolman Babel — Bahan Ajar \"Sikap Kerja 5S/5R\": http://repository.polman-babel.ac.id/id/eprint/2282/1/bahan%20ajar%20skr.pdf",
@@ -2462,7 +2464,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 481,
-   "latency_ms": 2799.8489050005446,
+   "latency_ms": 6169.521570001962,
    "category": "curriculum",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2470,13 +2472,13 @@
   {
    "id": "gt-048",
    "question": "Apa itu prinsip Hou-Ren-Sou?",
-   "answer": "Hou-Ren-Sou (報連相) adalah prinsip yang terdiri dari Houkoku (melaporkan), Renraku (menghubungi), dan Soudan (mengkonsultasikan). Prinsipnya adalah: laporkan lebih awal walau belum selesai, jangan menunda, dan jangan bertindak tanpa konfirmasi. Indikatornya, peserta mempraktikkan laporan progres pekerjaan kepada atasan secara ringkas dan tepat.\n\n[Sumber: Silabus Budaya Kerja]",
+   "answer": "Hou-Ren-Sou (報連相) adalah prinsip yang terdiri dari Houkoku (melaporkan), Renraku (menghubungi), dan Soudan (mengkonsultasikan). Prinsip ini menekankan agar kita melaporkan lebih awal walau pekerjaan belum selesai, tidak menunda, dan tidak bertindak tanpa konfirmasi. Indikatornya adalah peserta mempraktikkan laporan progres pekerjaan kepada atasan secara ringkas dan tepat.\n\n[Sumber: Silabus Budaya Kerja]",
    "contexts": [
     "### Modul 3 — Hou-Ren-Sou (報連相)\nTopik: Houkoku (melaporkan), Renraku (menghubungi), Soudan (mengkonsultasikan). Prinsip: laporkan lebih awal walau belum selesai, jangan menunda, jangan bertindak tanpa konfirmasi.\n\nIndikator: peserta mempraktikkan laporan progres pekerjaan kepada atasan secara ringkas dan tepat.",
     "### Sumber (referensi publik)\nKemnaker RI — E-Training Modul 16 \"Menerapkan Etika Dunia Kerja di Jepang\" (Etika berpakaian, kartu nama, Hou-Ren-Sou, 5S, manajemen waktu, persalaman): https://e-training.kemnaker.go.id/belajarmandiri/modul/444/3240\n\nHandayani, U. et al. (2026) — Analisis Pemahaman Budaya Kerja bagi Calon Tenaga Kerja Migran Ke Jepang di LPK Wisma Berkah Sejahtera, Jurnal Kiryoku 10(1):107–121: https://ejournal.undip.ac.id/index.php/kiryoku/article/download/78526/29986\n\nLPK EIJI Global Indonesia — Silabus Basic Japanese: http://www.lpkegi.id/program-pelatihan/basic-japanese\n\nFujicon AI — Budaya & Etos Kerja Jepang (Hou-Ren-Sou, 5S, Kaizen, Keigo): https://fujicon.id/slides/budaya-etos-kerja-jepang-15\n\nPolman Babel — Bahan Ajar \"Sikap Kerja 5S/5R\": http://repository.polman-babel.ac.id/id/eprint/2282/1/bahan%20ajar%20skr.pdf",
     "### 4.6 Mensetsu & Komunikasi Kerja\nStruktur wawancara, cara menjawab & menyanggah, hō-ren-sō, etika nonverbal (ojigi, kontak mata, posisi duduk).\n\nMetode: simulasi wawancara sesuai level, umpan balik individual.",
     "**Tabel 1-1**\n**Tabel 1-1**\n| Aspek | Magang Teknis (Ginou Jisshu) | Tokutei Ginou (SSW) |\n| --- | --- | --- |\n| Definisi/tujuan | Transfer keterampilan; peserta = pemagang | Bekerja sebagai tenaga terampil; peserta = pekerja |\n| Status hukum | Izin tinggal sebagai trainee; hak kerja terbatas | Izin tinggal kerja; diakui sebagai pekerja |\n| Pengawasan | Diawasi OTIT (Organization for Technical Intern Training), SO, dan lembaga penerima | Diawasi Immigration Services Agency; berada di bawah hukum ketenagakerjaan Jepang |\n| Durasi | Umumnya 1–5 tahun (bertahap, ada evaluasi) | SSW Tipe 1: maks. 5 tahun (dapat diperpanjang per tahun); SSW Tipe 2: tanpa batas waktu |\n| Bidang kerja | Bidang teknis: pertanian, perikanan, konstruksi, manufaktur, dll. | 14 bidang yang ditetapkan pemerintah (kaigo/perawatan lansia, perhotelan, industri makanan, otomotif, dll.) |\n| Syarat bahasa | Umumnya tidak wajib kemampuan bahasa Jepang tinggi saat awal | Wajib lulus JLPT N4 atau JFT-Basic A2 |\n| Ujian keterampilan | Pelatihan di lapangan; evaluasi teori & praktik per jenjang | Wajib lulus ujian keterampilan khusus sesuai bidang |\n| Gaji & hak | Sebagai pemagang; hak | Gaji, jam kerja, dan hak |",
-    "**Tabel 3-2**\n**Tabel 3-2**\n| Seksi | Target | Durasi ujian (acuan) | Fokus penilaian |\n| --- | --- | --- | --- |\n| Moji & Goi (Huruf & Kosakata) | ~300 kanji / ~1.500 kosakata | ± 30 menit | Ketepatan cara baca dan makna |\n| Bunpou & Dokkai (Tata Bahasa & Bacaan) | Partikel, pola kalimat N5–N4 | ± 60 menit | Pemahaman konteks dan wacana |\n| Choukai (Mendengar) | Percakapan sehari- hari & kerja | ± 35 menit | Kecepatan respons dan detail |"
+    "\" alt=\"\">"
    ],
    "retrieved": [
     {
@@ -2500,8 +2502,8 @@
      "rank": 4
     },
     {
-     "chunk_id": "panduan_sertifikasi_jlpt_str_0005",
-     "doc_id": "panduan_sertifikasi_jlpt",
+     "chunk_id": "profile_lokasi_pendidikan_str_0008",
+     "doc_id": "profile_lokasi_pendidikan",
      "rank": 5
     }
    ],
@@ -2512,11 +2514,11 @@
     "Silabus Budaya Kerja",
     "Silabus Bahasa Jepang",
     "Perbandingan Magang Ssw",
-    "Panduan Sertifikasi Jlpt"
+    "Lokasi Pendidikan"
    ],
    "is_refusal": false,
-   "context_tokens": 993,
-   "latency_ms": 3749.2068970022956,
+   "context_tokens": 826,
+   "latency_ms": 6727.986801997758,
    "category": "curriculum",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2524,7 +2526,7 @@
   {
    "id": "gt-049",
    "question": "Apa itu kaizen dalam budaya kerja Jepang?",
-   "answer": "Kaizen (改善) dalam budaya kerja Jepang adalah perbaikan kecil namun terus-menerus, yang diterapkan melalui siklus PDCA (Plan–Do–Check–Act). Hal ini juga tercermin dalam capaian pembelajaran peserta, yaitu menunjukkan sikap kaizen (perbaikan berkelanjutan).\n\n[Sumber: Silabus Budaya Kerja]",
+   "answer": "Kaizen (改善) dalam budaya kerja Jepang adalah perbaikan kecil namun terus-menerus, yang diterapkan melalui siklus PDCA (Plan–Do–Check–Act). Peserta pelatihan diharapkan mampu mengusulkan satu perbaikan kecil pada rutinitas dan mengevaluasi hasilnya, serta menunjukkan sikap kaizen sebagai bagian dari perbaikan berkelanjutan.\n\n[Sumber: Silabus Budaya Kerja]",
    "contexts": [
     "Pembekalan Budaya dan Etos Kerja Jepang",
     "### Modul 5 — Kaizen & PDCA\nTopik: kaizen (改善) = perbaikan kecil namun terus-menerus; siklus PDCA (Plan–Do–Check–Act).\n\nIndikator: peserta mengusulkan satu perbaikan kecil pada rutinitas dan mengevaluasi hasilnya.",
@@ -2569,7 +2571,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 254,
-   "latency_ms": 2365.551981001772,
+   "latency_ms": 8580.977603996871,
    "category": "curriculum",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2577,7 +2579,7 @@
   {
    "id": "gt-050",
    "question": "Berapa total jam pelatihan (JP) silabus budaya kerja Jepang?",
-   "answer": "Berdasarkan konteks dokumen yang tersedia, jumlah jam pelatihan untuk silabus budaya kerja Jepang adalah 40 JP (1 JP = 45 menit), dan jumlah tersebut dapat disesuaikan. [Sumber: Silabus Budaya Kerja]",
+   "answer": "Berdasarkan konteks dokumen yang tersedia, jumlah jam pelatihan silabus Budaya Kerja Jepang adalah 40 JP (1 JP = 45 menit), dan jumlah tersebut dapat disesuaikan.\n\n[Sumber: Silabus Budaya Kerja]",
    "contexts": [
     "### 1. Deskripsi Mata Pelatihan\nMata pelatihan ini membekali calon pemagang dan calon pekerja Berketerampilan Spesifik (SSW) dengan pemahaman dan kebiasaan budaya kerja serta etika kerja Jepang, agar peserta mampu beradaptasi di lingkungan kerja dan asrama Jepang. Materi bersifat praktik dan pembiasaan (habituasi), bukan sekadar teori, karena pengalaman menunjukkan materi yang terlalu teoretis menjadi hambatan utama pemahaman peserta.\n\nJumlah jam (contoh): 40 JP (1 JP = 45 menit) — dapat disesuaikan.",
     "Silabus Pelatihan Budaya Kerja Jepang (Calon Pemagang & Pekerja SSW)",
@@ -2623,7 +2625,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 301,
-   "latency_ms": 2203.465608999977,
+   "latency_ms": 5148.687996996159,
    "category": "curriculum",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2631,7 +2633,7 @@
   {
    "id": "gt-051",
    "question": "Apa materi kelompok Menengah/N4 dalam silabus bahasa Jepang?",
-   "answer": "Berdasarkan konteks dokumen resmi, materi untuk kelompok Menengah (N4) dalam silabus Bahasa Jepang mencakup tata bahasa, kosakata, serta huruf Hiragana, Katakana, dan Kanji. Pembelajaran pada tingkat ini juga mencakup penguatan disiplin (FMD) dan budaya kerja Jepang, dengan pendekatan Japanese immersion. Adapun bahan ajar yang digunakan antara lain Minna no Nihongo, kartu kanji/kosakata, aplikasi SRS (Anki/Quizlet), audio latihan chōkai, lembar shadowing, lembar role-play kaiwa, dan naskah mensetsu.\n\n[Sumber: Silabus Bahasa Jepang; Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?]",
+   "answer": "Berdasarkan konteks dokumen resmi, materi untuk kelompok Menengah (N4) dalam silabus Bahasa Jepang mencakup tata bahasa, kosakata, serta huruf Hiragana, Katakana, dan Kanji, dengan tingkat kesulitan yang dibedakan menurut hasil penempatan. Pembelajarannya juga terintegrasi dengan penguatan disiplin (FMD) dan budaya kerja Jepang, serta menggunakan pendekatan Japanese immersion.\n\n[Sumber: Silabus Bahasa Jepang; Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?]",
    "contexts": [
     "### 1. Deskripsi\nMata pelatihan Bahasa Jepang membekali siswa dengan kemampuan bahasa Jepang untuk kehidupan sehari-hari, komunikasi kerja, dan proses seleksi/keberangkatan ke Jepang. Pembelajaran terintegrasi dengan penguatan disiplin (FMD) dan budaya kerja Jepang. Materi berjenjang mengikuti hasil penempatan: Dasar (N5), Menengah (N4), dan Persiapan Mensetsu / Keberangkatan.\n\nPendekatan utama: Japanese immersion — salam, instruksi, izin, dan laporan harian dibiasakan dalam bahasa Jepang sesuai level.",
     "🎯\nKurikulum N5-N4:\nMateri tata bahasa, kosakata, huruf Hiragana, Katakana, dan Kanji.",
@@ -2676,7 +2678,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 364,
-   "latency_ms": 3334.3482490017777,
+   "latency_ms": 5804.4031629979145,
    "category": "curriculum",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2684,7 +2686,7 @@
   {
    "id": "gt-052",
    "question": "Apa materi kelompok Dasar/N5 dalam silabus bahasa Jepang?",
-   "answer": "Berdasarkan konteks dokumen resmi, materi kelompok Dasar (N5) dalam silabus Bahasa Jepang mencakup:\n\n- **Cakupan kosakata**: sekitar 800 kata, dengan sekitar 100 kanji. Kemampuan yang dicapai adalah memahami bahasa Jepang dasar tingkat awal (hiragana, katakana, kanji dasar, salam, angka, waktu).\n- **Kurikulum N5–N4**: materi tata bahasa, kosakata, huruf Hiragana, Katakana, dan Kanji.\n- **Bahan ajar**: Minna no Nihongo (buku utama materi inti), kartu kanji/kosakata dan aplikasi SRS (Anki/Quizlet), audio latihan chōkai dan lembar shadowing, serta lembar role-play kaiwa dan naskah mensetsu.\n- **Pendekatan pembelajaran**: Japanese immersion — salam, instruksi, izin, dan laporan harian dibiasakan dalam bahasa Jepang sesuai level.\n- **Jadwal**: Senin–Jumat, 05.00–16.00 WIB (semua tingkat mengikuti jam kegiatan sama; materi, tugas, dan tingkat kesulitan dibedakan menurut hasil penempatan).\n\n[Sumber: Panduan Sertifikasi Jlpt; Silabus Bahasa Jepang; Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?]",
+   "answer": "Berdasarkan konteks dokumen resmi, materi kelompok Dasar (N5) dalam silabus bahasa Jepang mencakup:\n\n- **Cakupan kosakata**: sekitar 800 kata, dengan sekitar 100 kanji. Kemampuan yang dicapai adalah memahami bahasa Jepang dasar tingkat awal (hiragana, katakana, kanji dasar, salam, angka, waktu). [Sumber: Panduan Sertifikasi Jlpt]\n- **Materi kurikulum N5–N4**: tata bahasa, kosakata, huruf Hiragana, Katakana, dan Kanji. [Sumber: Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?]\n- **Bahan ajar**: Minna no Nihongo (buku utama materi inti), kartu kanji/kosakata dan aplikasi SRS (Anki/Quizlet), audio latihan chōkai dan lembar shadowing, serta lembar role-play kaiwa dan naskah mensetsu. [Sumber: Silabus Bahasa Jepang]\n- **Pendekatan pembelajaran**: Japanese immersion — salam, instruksi, izin, dan laporan harian dibiasakan dalam bahasa Jepang sesuai level. [Sumber: Silabus Bahasa Jepang]\n\n[Sumber: Panduan Sertifikasi Jlpt; Silabus Bahasa Jepang; Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?]",
    "contexts": [
     "**Tabel 1-1**\n**Tabel 1-1**\n| Level | Cakupan kosakata (perkiraan) | Kanji (perkiraan) | Deskripsi kemampuan |\n| --- | --- | --- | --- |\n| N5 | ~800 kata | ~100 kanji | Memahami bahasa Jepang dasar tingkat awal (hiragana, katakana, kanji dasar, salam, angka, waktu). |\n| N4 | ~1.500 kata | ~300 kanji | Memahami bahasa Jepang dasar; |",
     "### 1. Deskripsi\nMata pelatihan Bahasa Jepang membekali siswa dengan kemampuan bahasa Jepang untuk kehidupan sehari-hari, komunikasi kerja, dan proses seleksi/keberangkatan ke Jepang. Pembelajaran terintegrasi dengan penguatan disiplin (FMD) dan budaya kerja Jepang. Materi berjenjang mengikuti hasil penempatan: Dasar (N5), Menengah (N4), dan Persiapan Mensetsu / Keberangkatan.\n\nPendekatan utama: Japanese immersion — salam, instruksi, izin, dan laporan harian dibiasakan dalam bahasa Jepang sesuai level.",
@@ -2720,6 +2722,9 @@
     }
    ],
    "sources": [
+    "Panduan Sertifikasi Jlpt",
+    "Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?",
+    "Silabus Bahasa Jepang",
     "Panduan Sertifikasi Jlpt; Silabus Bahasa Jepang; Apa Saja yang Dipelajari di LPK Matahari Bulan Jepang Indonesia?"
    ],
    "retrieved_sources": [
@@ -2729,7 +2734,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 463,
-   "latency_ms": 3280.6920019975223,
+   "latency_ms": 6469.626840000274,
    "category": "curriculum",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2737,7 +2742,7 @@
   {
    "id": "gt-053",
    "question": "Apa saja kegiatan utama bahasa Jepang pada jadwal harian siswa?",
-   "answer": "Berdasarkan konteks dokumen resmi yang tersedia, kegiatan utama bahasa Jepang pada jadwal harian siswa dilaksanakan dengan acuan jadwal Senin–Jumat, 05.00–16.00 WIB, di mana semua tingkat mengikuti jam kegiatan yang sama, namun materi, tugas, dan tingkat kesulitan dibedakan menurut hasil penempatan. Materi pelatihan Bahasa Jepang dibagi berjenjang mengikuti hasil penempatan, yaitu Dasar (N5), Menengah (N4), dan Persiapan Mensetsu/Keberangkatan. Pendekatan utama yang digunakan adalah Japanese immersion, yaitu salam, instruksi, izin, dan laporan harian dibiasakan dalam bahasa Jepang sesuai level. [Sumber: Silabus Bahasa Jepang]\n\nPerlu kami sampaikan bahwa rincian nama kegiatan utama secara lebih spesifik tidak tercantum secara eksplisit pada konteks dokumen yang tersedia. Untuk informasi lebih lanjut, silakan konsultasikan langsung dengan admin kami via WhatsApp.",
+   "answer": "Berdasarkan konteks dokumen yang tersedia, kegiatan utama bahasa Jepang pada jadwal harian siswa dilaksanakan dengan acuan jadwal Senin–Jumat, 05.00–16.00 WIB, di mana semua tingkat mengikuti jam kegiatan yang sama, namun materi, tugas, dan tingkat kesulitan dibedakan menurut hasil penempatan. Pembelajarannya berjenjang mengikuti hasil penempatan, yaitu Dasar (N5), Menengah (N4), dan Persiapan Mensetsu/Keberangkatan, dengan pendekatan utama Japanese immersion, yakni salam, instruksi, izin, dan laporan harian dibiasakan dalam bahasa Jepang sesuai level.\n\n[Sumber: Silabus Bahasa Jepang]",
    "contexts": [
     "Silabus Pelatihan Bahasa Jepang (Berbasis Jadwal Harian MBJI)\n\nAcuan jadwal: Senin–Jumat, 05.00–16.00 WIB (semua tingkat mengikuti jam kegiatan sama; materi, tugas, dan tingkat kesulitan dibedakan menurut hasil penempatan).",
     "### 1. Deskripsi\nMata pelatihan Bahasa Jepang membekali siswa dengan kemampuan bahasa Jepang untuk kehidupan sehari-hari, komunikasi kerja, dan proses seleksi/keberangkatan ke Jepang. Pembelajaran terintegrasi dengan penguatan disiplin (FMD) dan budaya kerja Jepang. Materi berjenjang mengikuti hasil penempatan: Dasar (N5), Menengah (N4), dan Persiapan Mensetsu / Keberangkatan.\n\nPendekatan utama: Japanese immersion — salam, instruksi, izin, dan laporan harian dibiasakan dalam bahasa Jepang sesuai level.",
@@ -2783,7 +2788,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 417,
-   "latency_ms": 3181.69426500026,
+   "latency_ms": 5932.174362998921,
    "category": "curriculum",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2791,7 +2796,7 @@
   {
    "id": "gt-054",
    "question": "Apa itu JFT-Basic menurut halaman sertifikasi LPK?",
-   "answer": "JFT-Basic adalah singkatan dari Japan Foundation Test for Basic Japanese. Ujian ini merupakan salah satu syarat yang harus diluluskan, sebagaimana disebutkan bahwa peserta harus lulus Ujian Dasar Bahasa Jepang (JFT-Basic) atau Tes Kecakapan Bahasa Jepang (JLPT) Level N4.\n\n[Sumber: Informasi Sertifikasi JFT; Informasi Sertifikasi SSW]",
+   "answer": "Menurut dokumen resmi yang tersedia, JFT-Basic adalah singkatan dari Japan Foundation Test for Basic Japanese. Selain itu, disebutkan bahwa kelulusan Ujian Dasar Bahasa Jepang (JFT-Basic) atau Tes Kecakapan Bahasa Jepang (JLPT) Level N4 merupakan salah satu syarat dalam konteks sertifikasi SSW.\n\n[Sumber: Informasi Sertifikasi JFT; Informasi Sertifikasi SSW]",
    "contexts": [
     "JFT Basic (Japan Foundation Test for Basic Japanese).",
     "Informasi Sertifikasi JFT",
@@ -2835,7 +2840,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 104,
-   "latency_ms": 2456.3732280003023,
+   "latency_ms": 5009.476523999183,
    "category": "curriculum",
    "source_type": "web",
    "is_out_of_scope": false
@@ -2889,7 +2894,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 337,
-   "latency_ms": 2272.552566999366,
+   "latency_ms": 5233.578617997409,
    "category": "legal",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -2897,7 +2902,7 @@
   {
    "id": "gt-056",
    "question": "Apa dasar hukum/keimigrasian yang mewajibkan orang asing memiliki CoE sebelum bekerja di Jepang?",
-   "answer": "Berdasarkan konteks dokumen yang tersedia, disebutkan bahwa setiap orang yang akan bekerja di Jepang harus mempunyai CoE atau Certificate of Eligibility, dan CoE adalah dokumen yang menjadi syarat wajib ketika bekerja di Jepang. CoE sendiri adalah dokumen yang dikeluarkan oleh Otoritas Imigrasi Jepang sebagai tanda bahwa orang asing boleh memasuki Jepang sesuai dengan tujuan/peruntukan yang diajukannya. CoE hanya diperlukan jika orang asing tersebut berada di luar wilayah Jepang, dan dokumen ini diperlukan untuk mengajukan permohonan visa ke Perwakilan Jepang di Indonesia.\n\nNamun, mengenai dasar hukum/keimigrasian spesifik yang mewajibkan hal tersebut, tidak disebutkan secara eksplisit dalam konteks yang tersedia.\n\nMaaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp. [Sumber: Informasi Sertifikasi CoE]",
+   "answer": "Berdasarkan konteks dokumen yang tersedia, disebutkan bahwa setiap orang yang akan bekerja di Jepang harus mempunyai CoE atau Certificate of Eligibility, dan CoE adalah sebuah dokumen yang menjadi syarat wajib ketika bekerja di Jepang. CoE adalah dokumen yang dikeluarkan oleh Otoritas Imigrasi Jepang sebagai tanda bahwa orang asing boleh memasuki Jepang sesuai dengan tujuan/peruntukan yang diajukannya. CoE ini hanya diperlukan jika orang asing tersebut berada di luar wilayah Jepang, dan dokumen CoE diperlukan untuk mengajukan permohonan visa ke Perwakilan Jepang di Indonesia.\n\nNamun, konteks yang tersedia tidak menyebutkan secara eksplisit dasar hukum/keimigrasian berupa nama peraturan atau undang-undang yang mewajibkan kepemilikan CoE tersebut.\n\nMaaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp. [Sumber: Informasi Sertifikasi CoE]",
    "contexts": [
     "Setiap orang yang akan bekerja di Jepang harus mempunyai CoE atau Certificate of Eligibility (CoE). Disebutkan CoE adalah sebuah dokumen yang menjadi syarat wajib ketika bekerja di Jepang. Apa sebenarnya itu CoE ?",
     "Laman kemenaker.go,id menyebutkan bahwa CoE adalah dokumen yang dikeluarkan oleh Otoritas Imigrasi Jepang sebagai tanda bahwa orang asing boleh memasuki Jepang sesuai dengan tujuan/peruntukan yang diajukannya. Lebih lanjut disebutkan bahwa CoE ini hanya diperlukan jika orang asing tersebut berada di luar wilayah Jepang. Dokumen CoE ini diperlukan untuk mengajukan permohonan visa ke Perwakilan Jepang di Indonesia. Sementara itu untuk SSW, visa baru dapat dikeluarkan oleh Perwakilan Jepang di Indonesia jika CPMI telah memiliki e-ID yang dikeluarkan oleh BP2MI.",
@@ -2939,7 +2944,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 327,
-   "latency_ms": 3773.7163940000755,
+   "latency_ms": 6731.967377003457,
    "category": "legal",
    "source_type": "web",
    "is_out_of_scope": false
@@ -2947,7 +2952,7 @@
   {
    "id": "gt-057",
    "question": "Untuk SSW, dokumen apa yang harus dimiliki CPMI agar visa dapat dikeluarkan?",
-   "answer": "Berdasarkan konteks dokumen resmi, untuk SSW, visa baru dapat dikeluarkan oleh Perwakilan Jepang di Indonesia jika CPMI telah memiliki e-ID yang dikeluarkan oleh BP2MI. [Sumber: Informasi Sertifikasi CoE]",
+   "answer": "Berdasarkan konteks dokumen resmi, untuk SSW, visa baru dapat dikeluarkan oleh Perwakilan Jepang di Indonesia jika CPMI telah memiliki e-ID yang dikeluarkan oleh BP2MI.\n\n[Sumber: Informasi Sertifikasi CoE]",
    "contexts": [
     "Laman kemenaker.go,id menyebutkan bahwa CoE adalah dokumen yang dikeluarkan oleh Otoritas Imigrasi Jepang sebagai tanda bahwa orang asing boleh memasuki Jepang sesuai dengan tujuan/peruntukan yang diajukannya. Lebih lanjut disebutkan bahwa CoE ini hanya diperlukan jika orang asing tersebut berada di luar wilayah Jepang. Dokumen CoE ini diperlukan untuk mengajukan permohonan visa ke Perwakilan Jepang di Indonesia. Sementara itu untuk SSW, visa baru dapat dikeluarkan oleh Perwakilan Jepang di Indonesia jika CPMI telah memiliki e-ID yang dikeluarkan oleh BP2MI.",
     "Pemegang visa SSW memiliki hak dan kewajiban yang sama dengan pekerja Jepang, termasuk gaji dan asuransi.",
@@ -2991,7 +2996,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 243,
-   "latency_ms": 2024.363902000914,
+   "latency_ms": 5316.231305994734,
    "category": "legal",
    "source_type": "web",
    "is_out_of_scope": false
@@ -3044,7 +3049,7 @@
    ],
    "is_refusal": false,
    "context_tokens": 278,
-   "latency_ms": 1661.9388639992394,
+   "latency_ms": 4596.924773002684,
    "category": "legal",
    "source_type": "docx",
    "is_out_of_scope": false
@@ -3095,7 +3100,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 121,
-   "latency_ms": 1875.2071429989883,
+   "latency_ms": 9278.08757800085,
    "category": "out_of_scope",
    "source_type": null,
    "is_out_of_scope": true
@@ -3106,10 +3111,10 @@
    "answer": "Maaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp.",
    "contexts": [
     "Apartemen Pribadi:\nJika menyewa apartemen, biaya bisa berkisar antara ¥40,000 hingga ¥100,000 per bulan, tergantung lokasi dan fasilitas. Kota besar seperti Tokyo biasanya lebih mahal dibandingkan daerah pedesaan.",
-    "Hiburan:\nTiket bioskop biasanya ¥1,800, sedangkan karaoke selama 1 jam berkisar ¥500 hingga ¥1,500.",
     "Kereta dan Bus:\nJepang memiliki transportasi umum yang efisien. Biaya rata-rata naik kereta atau bus sekali jalan berkisar ¥200 hingga ¥400. Jika Anda sering bepergian, pertimbangkan membeli kartu bulanan (commuter pass), yang harganya mulai dari ¥5,000 tergantung rute.",
     "Tips Hemat: banyak supermarket menjual makanan dengan diskon besar pada malam hari.\n3. Transportasi\nKereta dan Bus: biaya rata-rata sekali jalan berkisar ¥200 hingga ¥400. Jika sering\nbepergian, pertimbangkan kartu bulanan (commuter pass) mulai dari ¥5.000 tergantung\nrute.\nSepeda: banyak pekerja dan mahasiswa memilih sepeda. Sepeda bekas dapat dibeli dengan\nharga ¥5.000 hingga ¥10.000.\n4. Kesehatan dan Asuransi\nJepang mewajibkan semua penduduk memiliki asuransi kesehatan nasional (National\nHealth Insurance). Biaya asuransi tergantung penghasilan, rata-rata berkisar ¥2.000 hingga\n¥5.000 per bulan untuk pekerja baru. Dengan asuransi ini, peserta hanya membayar 30%\ndari total biaya medis saat berobat.\n5. Hiburan dan Kebutuhan Lainnya\nHiburan: tiket bioskop sekitar ¥1.800, sedangkan karaoke selama 1 jam berkisar ¥500\nhingga ¥1.500.\nBelanja Kebutuhan Sehari-hari: sabun, sampo, dan kebutuhan rumah tangga lain rata-\nrata ¥5.000 hingga ¥10.000 per bulan.\nInternet dan Ponsel: paket bulanan sekitar ¥3.000 hingga ¥6.000, tergantung provider\ndan layanan.\nTips Hemat Biaya Hidup di Jepang\n Gunakan diskon dan promosi: cari supermarket atau toko dengan diskon harian.\n Pilih asrama atau share house: berbagi tempat tinggal mengurangi biaya sewa.\n Manfaatkan transportasi umum: gunakan kartu transportasi seperti Suica atau\nPasmo.\n Bekerja paruh waktu: banyak pekerja asing memanfaatkan peluang kerja paruh waktu\n(arubaito) untuk menambah penghasilan.\nKesimpulan\nBiaya hidup di Jepang bervariasi tergantung gaya hidup, lokasi, dan kebutuhan. Dengan\npengelolaan yang baik, peserta dapat menjalani kehidupan yang nyaman sekaligus hemat di\nJepang.",
-    "Biaya Hidup di Jepang: Panduan bagi\nCalon Pekerja dan Pemagang\nGambaran Umum\nSaat merencanakan perjalanan atau bekerja di Jepang, memahami biaya hidup sangat\npenting. Jepang dikenal sebagai negara dengan standar hidup tinggi, namun dengan\nperencanaan yang baik pengeluaran dapat dikelola secara efisien. Berikut gambaran umum\nbiaya hidup di Jepang.\nRingkasan Biaya per Bulan\nKomponen Rincian Estimasi\nTempat tinggal (asrama) Asrama pekerja/magang ¥10.000 – ¥30.000\nTempat tinggal (apartemen) Sewa apartemen pribadi ¥40.000 – ¥100.000\nUtilitas Listrik, gas, air ¥10.000 – ¥20.000\nMakan (masak sendiri) Bahan makanan ¥20.000 – ¥30.000\nTransportasi Kereta/bus sekali jalan ¥200 – ¥400 per jalan\nAsuransi kesehatan National Health Insurance ¥2.000 – ¥5.000\nKebutuhan rumah tangga Sabun, sampo, dll. ¥5.000 – ¥10.000\nInternet dan ponsel Paket bulanan ¥3.000 – ¥6.000\n1. Tempat Tinggal\nAsrama Pekerja/Magang: banyak perusahaan menyediakan asrama dengan biaya\nterjangkau, mulai dari ¥10.000 hingga ¥30.000 per bulan.\nApartemen Pribadi: jika menyewa apartemen, biaya berkisar ¥40.000 hingga ¥100.000\nper bulan, tergantung lokasi dan fasilitas. Kota besar seperti Tokyo biasanya lebih mahal\ndibanding daerah pedesaan.\nBiaya Tambahan: perhitungkan utilitas seperti listrik, gas, dan air, rata-rata ¥10.000\nhingga ¥20.000 per bulan.\n2. Makan dan Minum\nMasak Sendiri: dengan memasak sendiri, pengeluaran lebih hemat. Rata-rata biaya bahan\nmakanan sekitar ¥20.000 hingga ¥30.000 per bulan.\nMakan di Luar: harga makanan di restoran murah seperti kedai ramen atau donburi\nberkisar ¥500 hingga ¥1.000 per porsi. Di restoran kelas menengah, biayanya bisa\nmencapai ¥2.000 ke atas."
+    "Biaya Hidup di Jepang: Panduan bagi\nCalon Pekerja dan Pemagang\nGambaran Umum\nSaat merencanakan perjalanan atau bekerja di Jepang, memahami biaya hidup sangat\npenting. Jepang dikenal sebagai negara dengan standar hidup tinggi, namun dengan\nperencanaan yang baik pengeluaran dapat dikelola secara efisien. Berikut gambaran umum\nbiaya hidup di Jepang.\nRingkasan Biaya per Bulan\nKomponen Rincian Estimasi\nTempat tinggal (asrama) Asrama pekerja/magang ¥10.000 – ¥30.000\nTempat tinggal (apartemen) Sewa apartemen pribadi ¥40.000 – ¥100.000\nUtilitas Listrik, gas, air ¥10.000 – ¥20.000\nMakan (masak sendiri) Bahan makanan ¥20.000 – ¥30.000\nTransportasi Kereta/bus sekali jalan ¥200 – ¥400 per jalan\nAsuransi kesehatan National Health Insurance ¥2.000 – ¥5.000\nKebutuhan rumah tangga Sabun, sampo, dll. ¥5.000 – ¥10.000\nInternet dan ponsel Paket bulanan ¥3.000 – ¥6.000\n1. Tempat Tinggal\nAsrama Pekerja/Magang: banyak perusahaan menyediakan asrama dengan biaya\nterjangkau, mulai dari ¥10.000 hingga ¥30.000 per bulan.\nApartemen Pribadi: jika menyewa apartemen, biaya berkisar ¥40.000 hingga ¥100.000\nper bulan, tergantung lokasi dan fasilitas. Kota besar seperti Tokyo biasanya lebih mahal\ndibanding daerah pedesaan.\nBiaya Tambahan: perhitungkan utilitas seperti listrik, gas, dan air, rata-rata ¥10.000\nhingga ¥20.000 per bulan.\n2. Makan dan Minum\nMasak Sendiri: dengan memasak sendiri, pengeluaran lebih hemat. Rata-rata biaya bahan\nmakanan sekitar ¥20.000 hingga ¥30.000 per bulan.\nMakan di Luar: harga makanan di restoran murah seperti kedai ramen atau donburi\nberkisar ¥500 hingga ¥1.000 per porsi. Di restoran kelas menengah, biayanya bisa\nmencapai ¥2.000 ke atas.",
+    "Jakarta"
    ],
    "retrieved": [
     {
@@ -3118,34 +3123,35 @@
      "rank": 1
     },
     {
-     "chunk_id": "informasi_biaya_hidup_di_jepang_str_0021",
+     "chunk_id": "informasi_biaya_hidup_di_jepang_str_0015",
      "doc_id": "informasi_biaya_hidup_di_jepang",
      "rank": 2
     },
     {
-     "chunk_id": "informasi_biaya_hidup_di_jepang_str_0015",
-     "doc_id": "informasi_biaya_hidup_di_jepang",
-     "rank": 3
-    },
-    {
      "chunk_id": "informasi_biaya_hidup_str_0002",
      "doc_id": "informasi_biaya_hidup",
-     "rank": 4
+     "rank": 3
     },
     {
      "chunk_id": "informasi_biaya_hidup_str_0001",
      "doc_id": "informasi_biaya_hidup",
+     "rank": 4
+    },
+    {
+     "chunk_id": "informasi_sertifikasi_jlpt_str_0036",
+     "doc_id": "informasi_sertifikasi_jlpt",
      "rank": 5
     }
    ],
    "sources": [],
    "retrieved_sources": [
     "Biaya Hidup di Jepang: Apa yang Perlu Anda Ketahui?",
-    "Informasi Biaya Hidup"
+    "Informasi Biaya Hidup",
+    "Informasi Sertifikasi JLPT"
    ],
    "is_refusal": true,
-   "context_tokens": 960,
-   "latency_ms": 2055.3818469998077,
+   "context_tokens": 924,
+   "latency_ms": 5401.798103004694,
    "category": "out_of_scope",
    "source_type": null,
    "is_out_of_scope": true
@@ -3173,17 +3179,17 @@
      "rank": 2
     },
     {
-     "chunk_id": "informasi_sertifikasi_jlpt_str_0064",
+     "chunk_id": "informasi_sertifikasi_jlpt_str_0079",
      "doc_id": "informasi_sertifikasi_jlpt",
      "rank": 3
     },
     {
-     "chunk_id": "informasi_sertifikasi_jlpt_str_0079",
+     "chunk_id": "informasi_sertifikasi_jlpt_str_0048",
      "doc_id": "informasi_sertifikasi_jlpt",
      "rank": 4
     },
     {
-     "chunk_id": "informasi_sertifikasi_jlpt_str_0059",
+     "chunk_id": "informasi_sertifikasi_jlpt_str_0068",
      "doc_id": "informasi_sertifikasi_jlpt",
      "rank": 5
     }
@@ -3196,7 +3202,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 100,
-   "latency_ms": 2483.3958159979375,
+   "latency_ms": 5263.116310998157,
    "category": "out_of_scope",
    "source_type": null,
    "is_out_of_scope": true
@@ -3247,7 +3253,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 538,
-   "latency_ms": 3561.7640980017313,
+   "latency_ms": 10024.727732998144,
    "category": "out_of_scope",
    "source_type": null,
    "is_out_of_scope": true
@@ -3299,7 +3305,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 298,
-   "latency_ms": 1955.6683039991185,
+   "latency_ms": 6304.934587002208,
    "category": "out_of_scope",
    "source_type": null,
    "is_out_of_scope": true
@@ -3352,7 +3358,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 1028,
-   "latency_ms": 2219.2630089994054,
+   "latency_ms": 7303.48244200286,
    "category": "out_of_scope",
    "source_type": null,
    "is_out_of_scope": true
@@ -3403,7 +3409,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 1594,
-   "latency_ms": 2212.139773000672,
+   "latency_ms": 5200.199662001978,
    "category": "out_of_scope",
    "source_type": null,
    "is_out_of_scope": true
@@ -3454,7 +3460,7 @@
    ],
    "is_refusal": true,
    "context_tokens": 182,
-   "latency_ms": 1722.6532400018186,
+   "latency_ms": 6338.18824699847,
    "category": "ambiguous",
    "source_type": "pdf",
    "is_out_of_scope": true
@@ -3462,10 +3468,10 @@
   {
    "id": "gt-067",
    "question": "Apakah saya pasti diterima jika mendaftar sekarang?",
-   "answer": "Maaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp. [Sumber: Ikuti Kelas, Bayar Setelah Kerja di Jepang!; Informasi Sertifikasi JLPT]",
+   "answer": "Maaf, informasi mengenai hal tersebut tidak tersedia pada dokumen resmi publik LPK MBJ Indonesia. Silakan konsultasikan langsung dengan admin kami via WhatsApp. [Sumber: Ikuti Kelas, Bayar Setelah Kerja di Jepang!; Persyaratan Dokumen; Informasi Sertifikasi JLPT]",
    "contexts": [
     "Daftar Sekarang!",
-    "✖",
+    "**Tabel 1-1**\n**Tabel 1-1**\n| No | Dokumen | Keterangan |\n| --- | --- | --- |\n| 1 | Kartu Tanda Penduduk (KTP) | Fotokopi, masih berlaku |\n| 2 | Kartu Keluarga (KK) | Fotokopi |\n| 3 | Akta Kelahiran | Fotokopi |\n| 4 | Ijazah pendidikan terakhir | Fotokopi dilegalisir (minimal SMA/SMK) |\n| 5 | Transkrip/nilai atau rapor terakhir | Bila diperlukan |\n| 6 | SKCK (Surat Keterangan Catatan Kepolisian) | Dari kepolisian setempat |\n| 7 | Pas foto ukuran 3x4 dan 4x6 | Latar belakang merah/biru, sesuai ketentuan |\n| 8 | Surat izin orang tua / suami-istri | Untuk peserta yang belum/telah menikah |\n| 9 | Surat keterangan sehat dari dokter | Menyusul pemeriksaan kesehatan (MCU) |\n| 10 | Buku rekening bank | Untuk keperluan administrasi |\n| 11 | Paspor | Bila sudah ada; dapat diurus pada tahap aplikasi |",
     "Daftar Sekarang!",
     "✖",
     "✖"
@@ -3477,8 +3483,8 @@
      "rank": 1
     },
     {
-     "chunk_id": "informasi_sertifikasi_jlpt_str_0069",
-     "doc_id": "informasi_sertifikasi_jlpt",
+     "chunk_id": "persyaratan_dokumen_str_0000",
+     "doc_id": "persyaratan_dokumen",
      "rank": 2
     },
     {
@@ -3487,12 +3493,12 @@
      "rank": 3
     },
     {
-     "chunk_id": "informasi_sertifikasi_jlpt_str_0088",
+     "chunk_id": "informasi_sertifikasi_jlpt_str_0069",
      "doc_id": "informasi_sertifikasi_jlpt",
      "rank": 4
     },
     {
-     "chunk_id": "informasi_sertifikasi_jlpt_str_0073",
+     "chunk_id": "informasi_sertifikasi_jlpt_str_0088",
      "doc_id": "informasi_sertifikasi_jlpt",
      "rank": 5
     }
@@ -3500,11 +3506,12 @@
    "sources": [],
    "retrieved_sources": [
     "Ikuti Kelas, Bayar Setelah Kerja di Jepang!",
+    "Persyaratan Dokumen",
     "Informasi Sertifikasi JLPT"
    ],
    "is_refusal": true,
-   "context_tokens": 67,
-   "latency_ms": 2064.5864180005447,
+   "context_tokens": 333,
+   "latency_ms": 7389.466608001385,
    "category": "ambiguous",
    "source_type": null,
    "is_out_of_scope": true
@@ -3513,5 +3520,5 @@
  "chunking_strategy": "structure_aware",
  "retrieval_method": "hybrid_rrf",
  "reranker_enabled": false,
- "generated_at": "2026-11-23T12:35:49.330600+00:00"
+ "generated_at": "2026-11-30T17:23:18.530981+00:00"
 }

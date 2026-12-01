@@ -18,21 +18,43 @@ import yaml
 from rag_service.llm.generator import (
     DEFAULT_API_KEY_ENV,
     DEFAULT_BASE_URL,
+    DEFAULT_FALLBACK_MODELS,
     DEFAULT_MODEL_NAME,
     GenerationConfig,
+    _load_env_files_once,
+    _parse_model_list,
 )
 
 CONFIG_DIR = Path(__file__).resolve().parent / "configs"
 
 CHUNKING_STRATEGIES = ("fixed", "recursive", "semantic", "structure_aware")
-RETRIEVAL_METHODS = ("dense", "sparse_bm25", "hybrid_rrf", "hybrid_rerank")
+#: The locked 4x4 factorial design (E01-E16).
+BASE_RETRIEVAL_METHODS = ("dense", "sparse_bm25", "hybrid_rrf", "hybrid_rerank")
+#: Tier-2 reranker ablation: same retrievers with reranking but without RRF.
+RERANK_ABLATION_METHODS = ("dense_rerank", "sparse_rerank")
+RETRIEVAL_METHODS = BASE_RETRIEVAL_METHODS + RERANK_ABLATION_METHODS
 LOCKED_TOKEN_LIMIT = 512
 LOCKED_TOKEN_OVERLAP = 50
 LOCKED_RRF_K = 60
 LOCKED_FINAL_TOP_N = 5
 LOCKED_INITIAL_CANDIDATES = 20
 
-_HYBRID_METHODS = ("hybrid_rrf", "hybrid_rerank")
+#: Canonical experiment generator model (family/version). A gateway route prefix
+#: such as ``rag-su/`` or ``ban-so/`` is routing, not part of the locked model:
+#: ``_model_key`` compares only the model part, so any route of the same model
+#: passes validation.
+LOCKED_GENERATOR_MODEL = "deepseek-v4.1-flash:free"
+
+
+def _model_key(model_name: Any) -> str:
+    """Return the comparable model id without a gateway route prefix."""
+    text = str(model_name or "").strip().lower()
+    return text.rsplit("/", 1)[-1] if "/" in text else text
+
+#: Retrieval methods that apply the cross-encoder reranker.
+_RERANK_METHODS = ("hybrid_rerank", "dense_rerank", "sparse_rerank")
+#: Retrieval methods that fetch ``initial_candidates=20`` before narrowing to 5.
+_CANDIDATE_20_METHODS = ("hybrid_rrf",) + _RERANK_METHODS
 
 _METHOD_ALIASES = {
     "dense": "dense",
@@ -43,6 +65,10 @@ _METHOD_ALIASES = {
     "hybrid_rrf": "hybrid_rrf",
     "hybrid_rerank": "hybrid_rerank",
     "hybrid+rerank": "hybrid_rerank",
+    "dense_rerank": "dense_rerank",
+    "dense+rerank": "dense_rerank",
+    "sparse_rerank": "sparse_rerank",
+    "sparse+rerank": "sparse_rerank",
 }
 
 
@@ -69,21 +95,53 @@ def _positive_int(value: Any, name: str) -> int:
 
 
 def _parse_generation(raw: Dict[str, Any]) -> GenerationConfig:
-    """Map the YAML ``generation`` block onto :class:`GenerationConfig`."""
+    """Map the YAML ``generation`` block onto :class:`GenerationConfig`.
+
+    ``GENERATOR_MODEL`` / ``GENERATOR_BASE_URL`` / ``GENERATOR_API_KEY_ENV`` may
+    override the YAML route. This keeps the locked experiment YAML portable while
+    letting a local OpenAI-compatible gateway (``http://localhost:20128/v1``) be
+    selected without editing all 24 config files. Record the actual route in the
+    run log.
+    """
     raw = _require_mapping(raw, "generation")
-    model_name = raw.get("model_name") or raw.get("model") or DEFAULT_MODEL_NAME
+    # Make GENERATOR_MODEL / GENERATOR_BASE_URL in .env effective for experiment
+    # configs too (previously only the default ``GenerationConfig.from_env``).
+    _load_env_files_once()
+    model_name = (
+        os.getenv("GENERATOR_MODEL")
+        or raw.get("model_name")
+        or raw.get("model")
+        or DEFAULT_MODEL_NAME
+    )
     max_output = raw.get("max_output_tokens", raw.get("max_tokens", 600))
     seed = raw.get("seed")
+    raw_fallbacks = os.getenv("GENERATOR_MODEL_FALLBACKS")
+    if raw_fallbacks is None:
+        raw_fallbacks = raw.get("fallback_model_names") or raw.get("fallback_models")
+    fallback_model_names = (
+        _parse_model_list(raw_fallbacks)
+        if raw_fallbacks is not None
+        else DEFAULT_FALLBACK_MODELS
+    )
     return GenerationConfig(
         model_name=str(model_name),
-        base_url=str(raw.get("base_url") or DEFAULT_BASE_URL),
-        api_key_env=str(raw.get("api_key_env") or DEFAULT_API_KEY_ENV),
+        base_url=str(
+            os.getenv("GENERATOR_BASE_URL")
+            or raw.get("base_url")
+            or DEFAULT_BASE_URL
+        ),
+        api_key_env=str(
+            os.getenv("GENERATOR_API_KEY_ENV")
+            or raw.get("api_key_env")
+            or DEFAULT_API_KEY_ENV
+        ),
         temperature=float(raw.get("temperature", 0.0)),
         max_output_tokens=int(max_output),
         seed=None if seed is None else int(seed),
         disable_thinking=bool(raw.get("disable_thinking", True)),
         timeout_seconds=float(raw.get("timeout_seconds", 30.0)),
         max_retries=int(raw.get("max_retries", 2)),
+        fallback_model_names=fallback_model_names,
     )
 
 
@@ -134,13 +192,14 @@ class ExperimentConfig:
                 "initial_candidates must be >= final_top_n "
                 f"({self.initial_candidates} < {self.final_top_n})"
             )
-        if self.reranker_enabled and self.retrieval_method != "hybrid_rerank":
+        if self.reranker_enabled and self.retrieval_method not in _RERANK_METHODS:
             raise ConfigError(
-                "reranker_enabled=true is only valid for retrieval_method=hybrid_rerank"
+                "reranker_enabled=true is only valid for retrieval_method in "
+                f"{_RERANK_METHODS}"
             )
-        if self.retrieval_method == "hybrid_rerank" and not self.reranker_enabled:
+        if self.retrieval_method in _RERANK_METHODS and not self.reranker_enabled:
             raise ConfigError(
-                "retrieval_method=hybrid_rerank requires reranker_enabled=true"
+                f"retrieval_method={self.retrieval_method} requires reranker_enabled=true"
             )
         if self.reranker_enabled and not 0 < self.reranker_top_n <= self.initial_candidates:
             raise ConfigError(
@@ -203,7 +262,7 @@ class ExperimentConfig:
                 f"chunking strategy {strategy!r} (expected {expected_bm25!r})"
             )
 
-        reranker_enabled = bool(reranker.get("enabled", method == "hybrid_rerank"))
+        reranker_enabled = bool(reranker.get("enabled", method in _RERANK_METHODS))
 
         return cls(
             code=code,
@@ -276,8 +335,25 @@ def expected_experiment_matrix() -> Dict[str, Tuple[str, str]]:
     """
     matrix: Dict[str, Tuple[str, str]] = {}
     for chunk_index, chunking in enumerate(CHUNKING_STRATEGIES):
-        for retrieval_index, retrieval in enumerate(RETRIEVAL_METHODS):
-            code = f"E{chunk_index * len(RETRIEVAL_METHODS) + retrieval_index + 1:02d}"
+        for retrieval_index, retrieval in enumerate(BASE_RETRIEVAL_METHODS):
+            code = f"E{chunk_index * len(BASE_RETRIEVAL_METHODS) + retrieval_index + 1:02d}"
+            matrix[code] = (chunking, retrieval)
+    return matrix
+
+
+def expected_ablation_matrix() -> Dict[str, Tuple[str, str]]:
+    """Return the Tier-2 reranker ablation ``code -> (chunking, retrieval)``.
+
+    E17-E24 mirror the 4x4 rows with the two pure-rerank retrievers:
+    ``dense_rerank`` and ``sparse_rerank`` (no RRF).  The ordering is
+    row-major per chunking strategy: E17-E18 fixed, E19-E20 recursive,
+    E21-E22 semantic, E23-E24 structure-aware.
+    """
+    matrix: Dict[str, Tuple[str, str]] = {}
+    offset = len(expected_experiment_matrix())
+    for chunk_index, chunking in enumerate(CHUNKING_STRATEGIES):
+        for retrieval_index, retrieval in enumerate(RERANK_ABLATION_METHODS):
+            code = f"E{offset + chunk_index * len(RERANK_ABLATION_METHODS) + retrieval_index + 1:02d}"
             matrix[code] = (chunking, retrieval)
     return matrix
 
@@ -285,7 +361,7 @@ def expected_experiment_matrix() -> Dict[str, Tuple[str, str]]:
 def _validate_locked_values(code: str, config: "ExperimentConfig") -> List[str]:
     """Check the parameters that must be identical across all 16 runs."""
     errors: List[str] = []
-    expected = expected_experiment_matrix()[code]
+    expected = {**expected_experiment_matrix(), **expected_ablation_matrix()}[code]
 
     if config.code != code:
         errors.append(f"{code}: experiment.code is {config.code!r}")
@@ -315,7 +391,7 @@ def _validate_locked_values(code: str, config: "ExperimentConfig") -> List[str]:
 
     expected_candidates = (
         LOCKED_INITIAL_CANDIDATES
-        if config.retrieval_method in _HYBRID_METHODS
+        if config.retrieval_method in _CANDIDATE_20_METHODS
         else LOCKED_FINAL_TOP_N
     )
     if config.initial_candidates != expected_candidates:
@@ -324,7 +400,7 @@ def _validate_locked_values(code: str, config: "ExperimentConfig") -> List[str]:
             f"for retrieval_method={config.retrieval_method}"
         )
 
-    expects_reranker = config.retrieval_method == "hybrid_rerank"
+    expects_reranker = config.retrieval_method in _RERANK_METHODS
     if config.reranker_enabled != expects_reranker:
         errors.append(
             f"{code}: reranker_enabled must be {expects_reranker} "
@@ -350,8 +426,8 @@ def _validate_locked_values(code: str, config: "ExperimentConfig") -> List[str]:
         errors.append(f"{code}: retrieval.bm25_language must be 'indonesian'")
 
     generation = config.raw.get("generation") or {}
-    if generation.get("model_name") != DEFAULT_MODEL_NAME:
-        errors.append(f"{code}: generator must be {DEFAULT_MODEL_NAME}")
+    if _model_key(generation.get("model_name")) != _model_key(LOCKED_GENERATOR_MODEL):
+        errors.append(f"{code}: generator must be {LOCKED_GENERATOR_MODEL}")
     if float(generation.get("temperature", 0.0)) != 0.0:
         errors.append(f"{code}: generator temperature must be 0.0")
 
@@ -376,20 +452,23 @@ def validate_configs(directory: Union[str, Path, None] = None) -> List[str]:
         return [f"configuration directory not found: {target}"]
 
     expected = expected_experiment_matrix()
+    ablation = expected_ablation_matrix()
+    allowed = set(expected) | set(ablation)
     present = {path.stem for path in target.glob("E*.yaml")}
     errors: List[str] = []
 
+    # The 4x4 design is mandatory.  The Tier-2 ablation rows are optional:
+    # validate whichever subset exists (full set A = E17-E24, minimal set B =
+    # E17-E20) without rejecting a valid partial ablation.
     missing = sorted(set(expected) - present)
-    unexpected = sorted(present - set(expected))
+    unexpected = sorted(present - allowed)
     if missing:
         errors.append(f"missing configuration files: {', '.join(missing)}")
     if unexpected:
         errors.append(f"unexpected configuration files: {', '.join(unexpected)}")
 
-    for code in sorted(expected):
+    for code in sorted(present & allowed):
         path = target / f"{code}.yaml"
-        if not path.exists():
-            continue
         try:
             config = ExperimentConfig.from_yaml(path)
         except Exception as exc:  # noqa: BLE001 - report all config problems

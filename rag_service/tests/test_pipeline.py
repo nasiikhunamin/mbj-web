@@ -163,7 +163,7 @@ class TestExperimentConfig(unittest.TestCase):
         self.assertEqual(config.bm25_index, "bm25_structure_aware")
         self.assertEqual(config.embedding_model, "intfloat/multilingual-e5-base")
         self.assertEqual(config.generation.model_name, "deepseek-v4.1-flash:free")
-        self.assertEqual(config.generation.base_url, "https://tokenharbor.ai/v1")
+        self.assertEqual(config.generation.base_url, "http://localhost:20128/v1")
         self.assertEqual(config.generation.temperature, 0.0)
         self.assertTrue(config.generation.disable_thinking)
         self.assertIsNone(config.generation.seed)
@@ -241,6 +241,12 @@ class TestExperimentConfig(unittest.TestCase):
             make_config(retrieval_method="hybrid_rrf", reranker_enabled=True)
         with self.assertRaises(ConfigError):
             make_config(retrieval_method="hybrid_rerank", reranker_enabled=False)
+        with self.assertRaises(ConfigError):
+            make_config(retrieval_method="dense", reranker_enabled=True)
+        with self.assertRaises(ConfigError):
+            make_config(retrieval_method="dense_rerank", reranker_enabled=False)
+        with self.assertRaises(ConfigError):
+            make_config(retrieval_method="sparse_rerank", reranker_enabled=False)
 
     def test_token_overlap_must_be_smaller_than_limit(self):
         with self.assertRaises(ConfigError):
@@ -314,6 +320,32 @@ class TestPipelineRetrievalWiring(unittest.TestCase):
         self.assertEqual(self.reranker.calls[0]["top_n"], 5)
         self.assertEqual(len(result.chunks), 5)
         self.assertEqual([chunk.rank for chunk in result.chunks], [1, 2, 3, 4, 5])
+        self.assertGreaterEqual(result.rerank_latency_ms, 0.0)
+
+    def test_dense_rerank_fetches_twenty_candidates_then_reranks(self):
+        pipeline, _ = self.build(
+            retrieval_method="dense_rerank", reranker_enabled=True
+        )
+        result = pipeline.ask("Apa syarat usia?")
+
+        self.assertEqual(self.dense.calls[0]["top_k"], 20)
+        self.assertEqual(self.sparse.calls, [])
+        self.assertEqual(self.reranker.calls[0]["top_n"], 5)
+        self.assertEqual(len(result.chunks), 5)
+        self.assertEqual(result.retrieval_method, "dense_rerank")
+        self.assertGreaterEqual(result.rerank_latency_ms, 0.0)
+
+    def test_sparse_rerank_fetches_twenty_candidates_then_reranks(self):
+        pipeline, _ = self.build(
+            retrieval_method="sparse_rerank", reranker_enabled=True
+        )
+        result = pipeline.ask("Apa syarat usia?")
+
+        self.assertEqual(self.sparse.calls[0]["top_k"], 20)
+        self.assertEqual(self.dense.calls, [])
+        self.assertEqual(self.reranker.calls[0]["top_n"], 5)
+        self.assertEqual(len(result.chunks), 5)
+        self.assertEqual(result.retrieval_method, "sparse_rerank")
         self.assertGreaterEqual(result.rerank_latency_ms, 0.0)
 
     def test_generator_receives_the_final_chunks(self):

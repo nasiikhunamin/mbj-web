@@ -1,0 +1,414 @@
+{
+  "generated_at": "2026-11-30T16:31:45.069129+00:00",
+  "input": "data/analysis/cohen_kappa_annotations_interhuman.csv",
+  "method": "Percent agreement (primary) with Cohen's kappa (chance-corrected, supplementary)",
+  "target_kappa": 0.7,
+  "target_agreement": 0.9,
+  "bootstrap_iterations": 2000,
+  "seed": 42,
+  "rows_used": 370,
+  "percent_agreement": {
+    "value": 0.9783783783783784,
+    "percentage": 97.83783783783784,
+    "ci95": [
+      0.9621621621621622,
+      0.9918918918918919
+    ],
+    "interpretation": "excellent",
+    "target": 0.9,
+    "meets_target": true
+  },
+  "overall": {
+    "n": 370,
+    "observed_agreement": 0.9783783783783784,
+    "expected_agreement": 0.9783783783783784,
+    "kappa": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "agreement_ci95": [
+      0.9621621621621622,
+      0.9918918918918919
+    ],
+    "interpretation": "slight",
+    "target": 0.7,
+    "meets_target": false,
+    "confusion": {
+      "both_1": 362,
+      "both_0": 0,
+      "human_1_judge_0": 0,
+      "human_0_judge_1": 8
+    }
+  },
+  "by_experiment": {
+    "E01": {
+      "n": 24,
+      "observed_agreement": 0.9583333333333334,
+      "expected_agreement": 0.9583333333333334,
+      "kappa": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "agreement_ci95": [
+        0.875,
+        1.0
+      ],
+      "interpretation": "slight",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 23,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 1
+      }
+    },
+    "E02": {
+      "n": 27,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 27,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    },
+    "E03": {
+      "n": 20,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 20,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    },
+    "E04": {
+      "n": 20,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 20,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    },
+    "E05": {
+      "n": 27,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 27,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    },
+    "E06": {
+      "n": 28,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 28,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    },
+    "E07": {
+      "n": 20,
+      "observed_agreement": 0.95,
+      "expected_agreement": 0.95,
+      "kappa": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "agreement_ci95": [
+        0.85,
+        1.0
+      ],
+      "interpretation": "slight",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 19,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 1
+      }
+    },
+    "E08": {
+      "n": 23,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 23,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    },
+    "E09": {
+      "n": 23,
+      "observed_agreement": 0.9565217391304348,
+      "expected_agreement": 0.9565217391304348,
+      "kappa": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "agreement_ci95": [
+        0.8695652173913043,
+        1.0
+      ],
+      "interpretation": "slight",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 22,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 1
+      }
+    },
+    "E10": {
+      "n": 22,
+      "observed_agreement": 0.9545454545454546,
+      "expected_agreement": 0.9545454545454546,
+      "kappa": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "agreement_ci95": [
+        0.8636363636363636,
+        1.0
+      ],
+      "interpretation": "slight",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 21,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 1
+      }
+    },
+    "E11": {
+      "n": 25,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 25,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    },
+    "E12": {
+      "n": 26,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 26,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    },
+    "E13": {
+      "n": 21,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 21,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    },
+    "E14": {
+      "n": 20,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 20,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    },
+    "E15": {
+      "n": 23,
+      "observed_agreement": 0.8260869565217391,
+      "expected_agreement": 0.8260869565217391,
+      "kappa": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "agreement_ci95": [
+        0.6521739130434783,
+        0.9565217391304348
+      ],
+      "interpretation": "slight",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 19,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 4
+      }
+    },
+    "E16": {
+      "n": 21,
+      "observed_agreement": 1.0,
+      "expected_agreement": 1.0,
+      "kappa": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "agreement_ci95": [
+        1.0,
+        1.0
+      ],
+      "interpretation": "tidak terdefinisi",
+      "target": 0.7,
+      "meets_target": false,
+      "confusion": {
+        "both_1": 21,
+        "both_0": 0,
+        "human_1_judge_0": 0,
+        "human_0_judge_1": 0
+      }
+    }
+  }
+}

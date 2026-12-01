@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T15:50:20.135691+00:00",
+  "generated_at": "2026-11-30T18:28:03.119557+00:00",
   "input": "/home/nas/Downloads/laravel_app/data/analysis/cohen_kappa_annotations.csv",
   "method": "Percent agreement (primary) with Cohen's kappa (chance-corrected, supplementary)",
   "target_kappa": 0.7,

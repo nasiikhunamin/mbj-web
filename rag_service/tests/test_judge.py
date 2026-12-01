@@ -173,6 +173,9 @@ def test_json_max_attempts_must_be_positive():
         ("mistral-large-4", "mistral"),
         ("kimi-k3", "moonshot"),
         ("muse-spark-1.2", "unknown"),
+        ("rag-su/deepseek-v4.1-flash:free", "deepseek"),
+        ("tok-skr/mimo-v2.6-flash:free", "mimo"),
+        ("ru-crat/deepseek-ai/DeepSeek-V4.1-Flash", "deepseek"),
     ],
 )
 def test_model_family_mapping(model, family):
@@ -338,3 +341,26 @@ def test_served_model_is_recorded_when_it_differs(isolated_env, caplog):
     assert result.returned_model == "mimo-v2.6-flash-2026-11"
     assert result.requested_model == DEFAULT_JUDGE_MODEL
     assert result.snapshot["returned_model"] == "mimo-v2.6-flash-2026-11"
+
+
+def test_judge_falls_back_to_same_family_route_on_rate_limit(isolated_env):
+    config = JudgeConfig(
+        model_name="rag-su/mimo-v2.6-flash:free",
+        fallback_model_names=("tok-skr/mimo-v2.6-flash:free",),
+        base_url="https://example.test/v1",
+    )
+    fake = _FakeClient(
+        [
+            RuntimeError("Error code: 429 - Too Many Requests"),
+            _response("{}", model="mimo-v2.6-flash:free"),
+        ]
+    )
+    client = JudgeClient(config=config, client=fake)
+    result = client.complete("prompt")
+
+    assert [call["model"] for call in fake.completions.calls] == [
+        "rag-su/mimo-v2.6-flash:free",
+        "tok-skr/mimo-v2.6-flash:free",
+    ]
+    assert result.requested_model == "tok-skr/mimo-v2.6-flash:free"
+    assert result.snapshot["route_used"] == "tok-skr/mimo-v2.6-flash:free"

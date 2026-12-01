@@ -39,7 +39,7 @@ reranker:
   top_n: 5
 generation:
   provider: tokenharbor
-  base_url: https://tokenharbor.ai/v1
+  base_url: http://localhost:20128/v1
   api_key_env: TOKENHARBOR_API_KEY
   model_name: deepseek-v4.1-flash:free
   temperature: 0.0
